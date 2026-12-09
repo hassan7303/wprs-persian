@@ -16,6 +16,12 @@
 # Local PHP WoodMart reference copy (not the Rust woodmart-rtl theme).
 /wp-content/themes/woodmart/
 
+# WoodMart for WPRS lives in its own repo: https://github.com/hassan7303/wprs-woodmart
+/wp-content/themes/woodmart-rtl/
+/wp-content/plugins/woodmart-xts/
+/scripts/woodmart-rtl-watch.py
+/scripts/woodmart-rtl-watch.sh
+
 # Watcher / local logs
 *.log
 /tmp/
