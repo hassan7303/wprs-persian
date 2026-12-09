@@ -100,6 +100,19 @@ pub struct ServerConfig {
     /// WordPress 7.1.4 HTML parity tests remain unchanged.
     #[serde(default)]
     pub bundle_admin_scripts: bool,
+    /// The request header in which the reverse proxy in front of wprs passes
+    /// the client address, e.g. `"x-real-ip"` (nginx, Caddy) or
+    /// `"cf-connecting-ip"` (Cloudflare). Only that header is then read, so a
+    /// client cannot name its own address in another one; set it only when
+    /// every request arrives through that proxy. Unset, `cf-connecting-ip`,
+    /// `x-real-ip` and `x-forwarded-for` are tried in that order, and only for
+    /// connections from a loopback or private address.
+    #[serde(default)]
+    pub client_ip_header: Option<String>,
+    /// Maximum concurrent TCP connections accepted by the HTTP server.
+    /// Defaults to `1024`; set to `0` to disable the cap.
+    #[serde(default = "default_max_connections")]
+    pub max_connections: usize,
 }
 
 fn default_max_body_bytes() -> usize {
@@ -114,6 +127,10 @@ fn default_compression() -> bool {
     true
 }
 
+fn default_max_connections() -> usize {
+    1024
+}
+
 impl Default for ServerConfig {
     fn default() -> Self {
         Self {
@@ -121,6 +138,8 @@ impl Default for ServerConfig {
             request_timeout_secs: default_request_timeout_secs(),
             compression: default_compression(),
             bundle_admin_scripts: false,
+            client_ip_header: None,
+            max_connections: default_max_connections(),
         }
     }
 }

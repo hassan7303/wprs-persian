@@ -1417,12 +1417,21 @@ async fn entry_point(boot: &Arc<Boot>, request: Request) -> impl IntoResponse {
     };
     let path = raw_path.to_string();
     let query = raw_query.to_string();
-    let request_ip = extract_client_ip(headers).or_else(|| {
-        request
-            .extensions()
-            .get::<axum::extract::ConnectInfo<SocketAddr>>()
-            .map(|peer| peer.0.ip().to_string())
-    });
+    let peer = request
+        .extensions()
+        .get::<axum::extract::ConnectInfo<PeerAddr>>()
+        .map(|peer| peer.0.0.ip())
+        .or_else(|| {
+            request
+                .extensions()
+                .get::<axum::extract::ConnectInfo<SocketAddr>>()
+                .map(|peer| peer.0.ip())
+        });
+    let request_ip = client_ip(
+        headers,
+        peer,
+        boot.server_limits.client_ip_header.as_deref(),
+    );
     let user_agent = user_agent_ref.map(<[u8]>::to_vec);
     let http_referer = headers
         .get(axum::http::header::REFERER)
@@ -2049,17 +2058,56 @@ async fn front_entry(
     }
 }
 
-/// Extract the real client IP behind reverse proxies (Cloudflare, Vercel, Caddy/Nginx).
-fn extract_client_ip(headers: &axum::http::HeaderMap) -> Option<String> {
-    for name in ["cf-connecting-ip", "x-real-ip", "x-forwarded-for"] {
-        if let Some(val) = headers.get(name).and_then(|v| v.to_str().ok()) {
-            let candidate = val.split(',').next().unwrap_or("").trim();
-            if candidate.parse::<std::net::IpAddr>().is_ok() {
-                return Some(candidate.to_owned());
-            }
+/// The client address: the socket peer, or the address a reverse proxy
+/// (Cloudflare, Vercel, Caddy/Nginx) forwarded.
+///
+/// Forwarding headers are client-controlled unless a proxy overwrites them, so
+/// they are read only where a proxy is known to be in front: `trusted_header`
+/// (`[server] client_ip_header`) names the one header that proxy sets, and
+/// without it the usual headers are accepted only from a loopback or private
+/// peer, never from a client connected directly.
+fn client_ip(
+    headers: &axum::http::HeaderMap,
+    peer: Option<std::net::IpAddr>,
+    trusted_header: Option<&str>,
+) -> Option<String> {
+    let header_ip = |name: &str, last: bool| {
+        let value = headers.get(name)?.to_str().ok()?;
+        let mut hops = value.split(',');
+        let candidate = if last { hops.next_back() } else { hops.next() }?.trim();
+        candidate
+            .parse::<std::net::IpAddr>()
+            .is_ok()
+            .then(|| candidate.to_owned())
+    };
+    let forwarded = match trusted_header {
+        // A proxy appends the address it saw, so its entry is the last one.
+        Some(name) => header_ip(&name.to_ascii_lowercase(), true),
+        None if peer.is_none_or(is_proxy_peer) => {
+            ["cf-connecting-ip", "x-real-ip", "x-forwarded-for"]
+                .into_iter()
+                .find_map(|name| header_ip(name, false))
         }
+        None => None,
+    };
+    forwarded.or_else(|| peer.map(|ip| ip.to_string()))
+}
+
+/// Whether a connection comes from an address only a local or platform proxy
+/// can have: loopback, private, link-local, carrier-grade NAT or unique local.
+fn is_proxy_peer(ip: std::net::IpAddr) -> bool {
+    match ip {
+        std::net::IpAddr::V4(v4) => {
+            v4.is_loopback()
+                || v4.is_private()
+                || v4.is_link_local()
+                || (v4.octets()[0] == 100 && v4.octets()[1] & 0xc0 == 64)
+        }
+        std::net::IpAddr::V6(v6) => match v6.to_ipv4_mapped() {
+            Some(v4) => is_proxy_peer(std::net::IpAddr::V4(v4)),
+            None => v6.is_loopback() || v6.segments()[0] & 0xfe00 == 0xfc00,
+        },
     }
-    None
 }
 
 /// Extensions (compiled plugins, classic themes, CLI/XML-RPC dispatchers, and
@@ -2672,6 +2720,105 @@ fn is_ie(user_agent: Option<&[u8]>) -> Option<bool> {
     )
 }
 
+/// Peer socket address extracted from [`CappedListener`] for `ConnectInfo`.
+#[derive(Clone, Copy, Debug)]
+struct PeerAddr(SocketAddr);
+
+impl axum::extract::connect_info::Connected<axum::serve::IncomingStream<'_, CappedListener>>
+    for PeerAddr
+{
+    fn connect_info(target: axum::serve::IncomingStream<'_, CappedListener>) -> Self {
+        Self(*target.remote_addr())
+    }
+}
+
+/// TCP stream wrapper holding a connection-cap permit until the socket closes.
+struct CappedStream {
+    inner: tokio::net::TcpStream,
+    _permit: Option<tokio::sync::OwnedSemaphorePermit>,
+}
+
+impl tokio::io::AsyncRead for CappedStream {
+    fn poll_read(
+        mut self: std::pin::Pin<&mut Self>,
+        cx: &mut std::task::Context<'_>,
+        buf: &mut tokio::io::ReadBuf<'_>,
+    ) -> std::task::Poll<std::io::Result<()>> {
+        std::pin::Pin::new(&mut self.inner).poll_read(cx, buf)
+    }
+}
+
+impl tokio::io::AsyncWrite for CappedStream {
+    fn poll_write(
+        mut self: std::pin::Pin<&mut Self>,
+        cx: &mut std::task::Context<'_>,
+        buf: &[u8],
+    ) -> std::task::Poll<std::io::Result<usize>> {
+        std::pin::Pin::new(&mut self.inner).poll_write(cx, buf)
+    }
+
+    fn poll_flush(
+        mut self: std::pin::Pin<&mut Self>,
+        cx: &mut std::task::Context<'_>,
+    ) -> std::task::Poll<std::io::Result<()>> {
+        std::pin::Pin::new(&mut self.inner).poll_flush(cx)
+    }
+
+    fn poll_shutdown(
+        mut self: std::pin::Pin<&mut Self>,
+        cx: &mut std::task::Context<'_>,
+    ) -> std::task::Poll<std::io::Result<()>> {
+        std::pin::Pin::new(&mut self.inner).poll_shutdown(cx)
+    }
+}
+
+/// Listener wrapper that caps concurrent accepted TCP connections.
+struct CappedListener {
+    inner: tokio::net::TcpListener,
+    permits: Option<Arc<tokio::sync::Semaphore>>,
+}
+
+impl axum::serve::Listener for CappedListener {
+    type Io = CappedStream;
+    type Addr = SocketAddr;
+
+    async fn accept(&mut self) -> (Self::Io, Self::Addr) {
+        loop {
+            let permit = match self.permits {
+                Some(ref sem) => match Arc::clone(sem).acquire_owned().await {
+                    Ok(p) => Some(p),
+                    Err(_) => {
+                        tokio::time::sleep(std::time::Duration::from_secs(1)).await;
+                        continue;
+                    }
+                },
+                None => None,
+            };
+            match self.inner.accept().await {
+                Ok((stream, addr)) => {
+                    let _ = stream.set_nodelay(true);
+                    return (
+                        CappedStream {
+                            inner: stream,
+                            _permit: permit,
+                        },
+                        addr,
+                    );
+                }
+                Err(err) => {
+                    drop(permit);
+                    tracing::warn!(%err, "TCP accept error");
+                    tokio::time::sleep(std::time::Duration::from_millis(50)).await;
+                }
+            }
+        }
+    }
+
+    fn local_addr(&self) -> std::io::Result<Self::Addr> {
+        self.inner.local_addr()
+    }
+}
+
 /// `wprs serve`: boot the site (or setup-config.php without a configuration
 /// file) and answer HTTP on `listen` until shutdown.
 async fn serve(
@@ -2681,7 +2828,6 @@ async fn serve(
     root: &std::path::Path,
     pid_file: Option<&std::path::Path>,
 ) -> Result<(), Box<dyn std::error::Error>> {
-    use axum::serve::ListenerExt as _;
     let asset_root = root.canonicalize()?;
     let _ = login::INSTALL_ROOT.set(asset_root.clone());
     // Without a configuration file, setup-config.php writes one and
@@ -2698,32 +2844,36 @@ async fn serve(
         }),
         started_at: std::time::Instant::now(),
     });
-    if front.setup_config.is_some() {
+    let max_connections = if front.setup_config.is_some() {
         tracing::info!("No configuration file: serving wp-admin/setup-config.php");
+        config::ServerConfig::default().max_connections
     } else {
         let boot = start(config, &asset_root, workers)
             .map_err(|error| -> Box<dyn std::error::Error> { error })?;
+        let cap = boot.server_limits.max_connections;
         let _ = front.boot_fast.set(Arc::clone(&boot));
         *front.boot.write().expect("front lock") = Some(boot);
-    }
+        cap
+    };
     let app = Router::new()
         .route("/__wprs/health", get(health_endpoint))
         .fallback(front_entry)
         .layer(DefaultBodyLimit::max(8 * 1024 * 1024))
         .with_state(front);
-    let listener = tokio::net::TcpListener::bind(listen)
-        .await?
-        .tap_io(|tcp_stream| {
-            let _ = tcp_stream.set_nodelay(true);
-        });
+    let tcp_listener = tokio::net::TcpListener::bind(listen).await?;
+    let listener = CappedListener {
+        inner: tcp_listener,
+        permits: (max_connections > 0)
+            .then(|| Arc::new(tokio::sync::Semaphore::new(max_connections))),
+    };
     let _pid_guard = match pid_file {
         Some(path) => Some(ops::PidFileGuard::create(path)?),
         None => None,
     };
-    tracing::info!(%listen, workers, "HTTP front end listening");
+    tracing::info!(%listen, workers, max_connections, "HTTP front end listening");
     axum::serve(
         listener,
-        app.into_make_service_with_connect_info::<SocketAddr>(),
+        app.into_make_service_with_connect_info::<PeerAddr>(),
     )
     .with_graceful_shutdown(shutdown())
     .await?;
@@ -3346,6 +3496,47 @@ impl wprs_rest::RestContext for Ctx {
             .as_ref()
             .is_some_and(|p| p.disable_app_passwords)
     }
+    fn auth_check_lockout(&self, username: &str, kind: &str) -> Option<u64> {
+        let sec = self.plugin_extensions.security_policy.as_ref()?;
+        if !sec.rate_limit_enabled {
+            return None;
+        }
+        let gate = self.plugin_extensions.security_gate.as_ref()?;
+        let ip = self.request_ip.as_deref().unwrap_or("unknown");
+        let remaining_mins = gate.check_lockout(ip)?;
+        gate.record_block(
+            ip,
+            username,
+            kind,
+            &format!("rejected (locked out, {remaining_mins}m remaining)"),
+        );
+        Some(remaining_mins)
+    }
+    fn auth_record_failure(&self, username: &str, kind: &str) {
+        if let Some(ref sec) = self.plugin_extensions.security_policy
+            && sec.rate_limit_enabled
+            && let Some(ref gate) = self.plugin_extensions.security_gate
+        {
+            let ip = self.request_ip.as_deref().unwrap_or("unknown");
+            let _ = gate.record_failure(
+                ip,
+                username,
+                kind,
+                sec.max_login_attempts,
+                sec.attempt_window_mins,
+                sec.lockout_duration_mins,
+            );
+        }
+    }
+    fn auth_clear_failures(&self) {
+        if let Some(ref sec) = self.plugin_extensions.security_policy
+            && sec.rate_limit_enabled
+            && let Some(ref gate) = self.plugin_extensions.security_gate
+        {
+            let ip = self.request_ip.as_deref().unwrap_or("unknown");
+            gate.clear_failures(ip);
+        }
+    }
     fn unported_write_constant(&self) -> Option<&'static str> {
         self.unported_write_constant
     }
@@ -3689,7 +3880,96 @@ fn dispatch(
 
 #[cfg(test)]
 mod tests {
-    use super::ENTRY_POINTS;
+    use super::{ENTRY_POINTS, client_ip};
+
+    #[test]
+    fn client_ip_reads_forwarding_headers_only_behind_a_proxy() {
+        let headers = |pairs: &[(&'static str, &'static str)]| {
+            let mut map = axum::http::HeaderMap::new();
+            for (name, value) in pairs {
+                map.insert(*name, value.parse().unwrap());
+            }
+            map
+        };
+        let ip = |s: &str| Some(s.parse::<std::net::IpAddr>().unwrap());
+        let spoofed = headers(&[
+            ("cf-connecting-ip", "9.9.9.9"),
+            ("x-real-ip", "203.0.113.7"),
+            ("x-forwarded-for", "9.9.9.9, 203.0.113.7"),
+        ]);
+        // A client connected directly cannot name its own address.
+        assert_eq!(
+            client_ip(&spoofed, ip("198.51.100.4"), None).as_deref(),
+            Some("198.51.100.4")
+        );
+        // Behind a local proxy with no header configured: the previous order.
+        assert_eq!(
+            client_ip(&spoofed, ip("127.0.0.1"), None).as_deref(),
+            Some("9.9.9.9")
+        );
+        assert_eq!(
+            client_ip(&headers(&[]), ip("10.0.0.2"), None).as_deref(),
+            Some("10.0.0.2")
+        );
+        // With the proxy's header configured, only that header counts, and for
+        // a list the entry the proxy appended.
+        assert_eq!(
+            client_ip(&spoofed, ip("127.0.0.1"), Some("X-Real-IP")).as_deref(),
+            Some("203.0.113.7")
+        );
+        assert_eq!(
+            client_ip(&spoofed, ip("127.0.0.1"), Some("x-forwarded-for")).as_deref(),
+            Some("203.0.113.7")
+        );
+        assert_eq!(
+            client_ip(
+                &headers(&[("cf-connecting-ip", "9.9.9.9")]),
+                ip("127.0.0.1"),
+                Some("x-real-ip")
+            )
+            .as_deref(),
+            Some("127.0.0.1")
+        );
+    }
+
+    #[test]
+    fn cap_constants_read_from_wp_constants() {
+        let mut map = std::collections::BTreeMap::new();
+        assert_eq!(
+            crate::ctx::auth::cap_constants_from_map(&map),
+            wprs_auth::capabilities::CapConstants::default()
+        );
+
+        map.insert("WP_DEBUG".into(), crate::config::Constant::Bool(true));
+        map.insert(
+            "DISALLOW_FILE_EDIT".into(),
+            crate::config::Constant::Bool(true),
+        );
+        map.insert(
+            "DISALLOW_FILE_MODS".into(),
+            crate::config::Constant::Bool(true),
+        );
+        map.insert(
+            "ALLOW_UNFILTERED_UPLOADS".into(),
+            crate::config::Constant::Bool(true),
+        );
+        map.insert(
+            "DISALLOW_UNFILTERED_HTML".into(),
+            crate::config::Constant::Bool(true),
+        );
+        let caps = crate::ctx::auth::cap_constants_from_map(&map);
+        assert!(caps.wp_debug);
+        assert!(caps.disallow_file_edit);
+        assert!(caps.disallow_file_mods);
+        assert!(caps.allow_unfiltered_uploads);
+        assert!(caps.disallow_unfiltered_html);
+    }
+
+    #[test]
+    fn server_config_defaults_include_connection_cap() {
+        let cfg = crate::config::ServerConfig::default();
+        assert_eq!(cfg.max_connections, 1024);
+    }
 
     /// dispatch() takes the first entry whose path matches, so a second entry
     /// for the same path would never answer.
