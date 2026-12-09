@@ -1,0 +1,144 @@
+/* WoodMart RTL companion stylesheet for WPRS classic theme */
+
+html {
+  direction: rtl;
+}
+
+body.woodmart-rtl {
+  text-align: right;
+}
+
+.whb-row,
+.wd-nav,
+.products,
+.wd-shop-tools,
+.wd-toolbar {
+  direction: rtl;
+}
+
+.wd-header-cart .wd-cart-number,
+.wd-tools-count {
+  margin-right: 0.25rem;
+  margin-left: 0;
+}
+
+.shop_table th,
+.shop_table td {
+  text-align: right;
+}
+
+.checkout-form label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: right;
+}
+
+.wd-close-side {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 999;
+  transition: opacity 0.2s ease;
+}
+
+.wd-close-side.wd-opened {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wd-header-nav.wd-opened {
+  display: block;
+}
+
+.product-image-placeholder {
+  display: block;
+  min-height: 180px;
+  background: linear-gradient(135deg, #f3f3f3, #e8e8e8);
+  border-radius: 4px;
+}
+
+.product-image-placeholder.large {
+  min-height: 360px;
+}
+
+.shop-loop-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.wd-shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.wd-products-shop-view a.current-variation {
+  font-weight: 700;
+  color: var(--wd-primary-color, #83b735);
+}
+
+.wd-checkout-steps {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+.wd-checkout-steps .active {
+  font-weight: 700;
+  color: var(--wd-primary-color, #83b735);
+}
+
+.wd-page-title {
+  margin-bottom: 1.5rem;
+}
+
+.screen-reader-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.scrollToTop {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: auto;
+  z-index: 1000;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--wd-primary-color, #83b735);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .wd-toolbar {
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+    display: flex;
+    justify-content: space-around;
+    background: #fff;
+    border-top: 1px solid #eee;
+    z-index: 998;
+    padding: 0.35rem 0;
+  }
+}

@@ -1,0 +1,247 @@
+/*
+Theme Name: WoodMart RTL
+Theme URI: https://wprs.dev/
+Author: WPRS Contributors
+Description: WoodMart classic RTL theme for WPRS (ported from Iran WoodMart PHP).
+Version: 0.4.0
+Text Domain: woodmart-rtl
+Tags: rtl-language-support, e-commerce, custom-colors, custom-menu
+*/
+
+@font-face {
+  font-family: "Shabnam";
+  src: url("assets/fonts/Shabnam-Light-FD.woff2") format("woff2"),
+       url("assets/fonts/Shabnam-Light-FD.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shabnam";
+  src: url("assets/fonts/Shabnam-FD.woff2") format("woff2"),
+       url("assets/fonts/Shabnam-FD.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shabnam";
+  src: url("assets/fonts/Shabnam-Bold-FD.woff2") format("woff2"),
+       url("assets/fonts/Shabnam-Bold-FD.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "woodmart-font";
+  src: url("assets/fonts/woodmart-font.woff2") format("woff2"),
+       url("assets/fonts/woodmart-font.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "woodmart-font";
+  src: url("assets/fonts/woodmart-font-1-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+E000-F8FF;
+}
+
+:root {
+  --wd-primary-color: #83b735;
+  --wd-alternative-color: #fbbc34;
+  --wd-text-color: #333333;
+  --wd-link-color: #333333;
+  --wd-link-color-hover: #242424;
+  --wd-bg: #ffffff;
+  --wd-font: "Shabnam", "Tahoma", sans-serif;
+  --wd-container: 1222px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  direction: rtl;
+}
+
+body.woodmart-rtl {
+  margin: 0;
+  font-family: var(--wd-font);
+  color: var(--wd-text-color);
+  background: var(--wd-bg);
+  line-height: 1.7;
+}
+
+a { color: var(--wd-link-color); text-decoration: none; }
+a:hover { color: var(--wd-link-color-hover); }
+
+.whb-header,
+.wd-footer,
+.wd-page-content {
+  max-width: var(--wd-container);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.whb-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  flex-wrap: wrap;
+}
+
+.whb-general-header {
+  border-bottom: 1px solid #eee;
+}
+
+.whb-top-bar {
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.whb-top-bar a { color: #fff; }
+
+.site-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--wd-primary-color);
+}
+
+.wd-nav {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wd-header-cart .wd-tools-count,
+.cart-count {
+  background: var(--wd-primary-color);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  font-size: 0.75rem;
+  margin-inline-start: 0.25rem;
+}
+
+.button,
+button.button,
+a.button {
+  display: inline-block;
+  background: var(--wd-primary-color);
+  color: #fff !important;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.button.alt,
+.checkout-button {
+  background: var(--wd-alternative-color);
+  color: #222 !important;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+.products .product {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.price .amount {
+  color: var(--wd-primary-color);
+  font-weight: 700;
+}
+
+.wd-page-title {
+  margin: 1.5rem 0 1rem;
+}
+
+.wd-footer {
+  margin-top: 3rem;
+  padding: 2rem 1rem;
+  border-top: 1px solid #eee;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.shop_table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.shop_table th,
+.shop_table td {
+  border-bottom: 1px solid #eee;
+  padding: 0.75rem;
+  text-align: right;
+}
+
+.checkout-form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 420px;
+}
+.checkout-form input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.products.columns-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.products.columns-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.products.columns-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.products.columns-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.products.columns-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+.container { max-width: var(--wd-container); margin: 0 auto; padding: 0 1rem; }
+.whb-flex-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; width: 100%; }
+.page-title { padding: 2rem 0; background: #f7f7f7; margin-bottom: 1.5rem; }
+.page-title .entry-title { margin: 0; font-family: var(--wd-title-font); color: var(--wd-title-color); text-transform: var(--wd-title-transform); }
+.breadcrumbs { font-size: 0.9rem; color: #777; margin-top: 0.5rem; }
+.footer-container { margin-top: 3rem; border-top: 1px solid #eee; padding: 2rem 0 0; }
+.footer-widgets.wd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.copyrights-wrapper { border-top: 1px solid #eee; padding: 1rem 0; margin-top: 1.5rem; font-size: 0.9rem; color: #666; }
+.min-footer { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.wd-toolbar { position: fixed; inset-inline: 0; bottom: 0; display: none; background: #fff; border-top: 1px solid #eee; z-index: 100; }
+.wd-toolbar-item { flex: 1; text-align: center; padding: 0.4rem 0; font-size: 0.7rem; }
+.scrollToTop { position: fixed; bottom: 5rem; inset-inline-end: 1rem; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--wd-primary-color); color: #fff; display: none; align-items: center; justify-content: center; z-index: 99; }
+.product-image-placeholder { display: block; aspect-ratio: 1; background: #f0f0f0; border-radius: var(--wd-brd-radius); }
+.product-image-placeholder.large { min-height: 320px; }
+.wrapper-boxed { background: #f3f3f3; }
+.wrapper-boxed .whb-header, .wrapper-boxed .wd-main, .wrapper-boxed .footer-container { background: var(--wd-bg); }
+.woodmart-dark { background: #1a1a1a; color: #eee; }
+.wd-header-nav.wd-opened { display: block; }
+h1,h2,h3,h4,h5,h6 { font-family: var(--wd-title-font); font-weight: var(--wd-title-font-weight); color: var(--wd-title-color); }
+.wd-entities-title { font-family: var(--wd-entities-title-font); font-weight: var(--wd-entities-title-font-weight); color: var(--wd-entities-title-color); }
+.button, button.button, a.button { background: var(--btn-default-bgcolor); border-radius: var(--wd-brd-radius); }
+.button.alt, .checkout-button, .single_add_to_cart_button { background: var(--btn-accented-bgcolor); }
+
+@media (max-width: 900px) {
+  .products, .products.columns-3, .products.columns-4, .products.columns-5, .products.columns-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-widgets.wd-grid { grid-template-columns: 1fr 1fr; }
+  .wd-toolbar { display: flex; }
+  body.woodmart-rtl { padding-bottom: 3.5rem; }
+}
+@media (max-width: 600px) {
+  .products, .products.columns-2 { grid-template-columns: 1fr; }
+  .wd-nav { flex-direction: column; }
+  .footer-widgets.wd-grid { grid-template-columns: 1fr; }
+}

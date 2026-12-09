@@ -1,0 +1,21 @@
+[package]
+name = "wprs-plugin-woo"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Minimal WooCommerce-compatible commerce layer for WPRS (catalog, cart, checkout)."
+
+[package.metadata.wprs]
+name = "WPRS Woo"
+version = "0.1.0"
+description = "Minimal product catalog, cart, and checkout for WPRS themes."
+author = "WPRS Contributors"
+text_domain = "wprs-woo"
+sdk_version = "1.0.0"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+wprs-options = { path = "../../../crates/wprs-options" }
+wprs-php = { path = "../../../crates/wprs-php" }
+wprs-sdk = { path = "../../../crates/wprs-sdk" }

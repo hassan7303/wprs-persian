@@ -1,0 +1,5699 @@
+[
+  {
+    "id": "accessibility_outline_group",
+    "file": "colors.php",
+    "section": "styles_section",
+    "type": "group",
+    "default": "dotted",
+    "name": "Keyboard focus outline",
+    "description": "Define the style, thickness, and color of the outline around interactive elements that will be accessible for keyboard navigation using the \"Tab\" and \"Enter\" keys. Leave the \"Color\" option empty so the outline color relies on the element's current color scheme."
+  },
+  {
+    "id": "add_to_cart_action",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "buttons",
+    "default": "widget",
+    "name": "Action after add to cart",
+    "description": "Choose between showing an informative popup and opening the shopping cart widget."
+  },
+  {
+    "id": "add_to_cart_action_timeout",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide widget automatically",
+    "description": "After adding to cart the shopping cart widget will be hidden automatically"
+  },
+  {
+    "id": "add_to_cart_action_timeout_number",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "range",
+    "default": 3,
+    "name": "Hide widget after",
+    "description": "Set the number of seconds for the shopping cart widget to be displayed after adding to cart"
+  },
+  {
+    "id": "additional_info_tab_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Additional info tab priority"
+  },
+  {
+    "id": "additional_tab_2_content_type",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "text",
+    "name": "Content type"
+  },
+  {
+    "id": "additional_tab_2_html_block",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "additional_tab_2_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Priority"
+  },
+  {
+    "id": "additional_tab_2_text",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "textarea",
+    "default": "",
+    "name": "Text"
+  },
+  {
+    "id": "additional_tab_2_title",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Tab title",
+    "description": "Leave empty to disable custom tab"
+  },
+  {
+    "id": "additional_tab_3_content_type",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "text",
+    "name": "Content type"
+  },
+  {
+    "id": "additional_tab_3_html_block",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "additional_tab_3_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Priority"
+  },
+  {
+    "id": "additional_tab_3_text",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "textarea",
+    "default": "",
+    "name": "Text"
+  },
+  {
+    "id": "additional_tab_3_title",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Tab title",
+    "description": "Leave empty to disable custom tab"
+  },
+  {
+    "id": "additional_tab_content_type",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "text",
+    "name": "Content type"
+  },
+  {
+    "id": "additional_tab_html_block",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "additional_tab_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Priority"
+  },
+  {
+    "id": "additional_tab_text",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "textarea",
+    "default": "",
+    "name": "Text"
+  },
+  {
+    "id": "additional_tab_title",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "default": "Shipping & Delivery",
+    "name": "Tab title",
+    "description": "Leave empty to disable custom tab"
+  },
+  {
+    "id": "advanced_js",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "switcher",
+    "default": false,
+    "name": "Advanced scripts controls",
+    "description": "This option doesn't affect anything. It just shows/hides all scripts configuration. Note that we don't recommend you enable/disable any scripts if you are not sure how they work."
+  },
+  {
+    "id": "advanced_typography",
+    "file": "typography.php",
+    "section": "advanced_typography_section",
+    "type": "typography",
+    "name": "Advanced typography"
+  },
+  {
+    "id": "advanced_typography_button",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "typography",
+    "name": "Advanced button styles"
+  },
+  {
+    "id": "after_add_to_cart_content_type",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "buttons",
+    "default": "text",
+    "name": "After \"Add to cart button\""
+  },
+  {
+    "id": "after_add_to_cart_html_block",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "age_verify",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Enable age verification popup"
+  },
+  {
+    "id": "age_verify_background",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "background",
+    "name": "Background"
+  },
+  {
+    "id": "age_verify_color_scheme",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Text color scheme"
+  },
+  {
+    "id": "age_verify_text",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "textarea",
+    "default": "<h4 class=\"text-center\">Are you over 18?</h4>\n<p class=\"text-center\">You must be 18 years of age or older to view page. Please verify your age to enter.</p>",
+    "name": "Popup message",
+    "description": "Write a message warning your visitors about age restriction on your website"
+  },
+  {
+    "id": "age_verify_text_error",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "textarea",
+    "default": "<h4 class=\"text-center\">Access forbidden</h4>\n<p class=\"text-center\">Your access is restricted because of your age.</p>",
+    "name": "Error message",
+    "description": "This message will be displayed when the visitor don't verify his age."
+  },
+  {
+    "id": "age_verify_width",
+    "file": "general.php",
+    "section": "age_verify_section",
+    "type": "range",
+    "default": 500,
+    "name": "Width"
+  },
+  {
+    "id": "aioseo_pages_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "All in One SEO breadcrumbs for pages"
+  },
+  {
+    "id": "aioseo_shop_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "All in One SEO breadcrumbs for shop"
+  },
+  {
+    "id": "ajax_portfolio",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "AJAX portfolio",
+    "description": "Use AJAX functionality for portfolio categories links."
+  },
+  {
+    "id": "ajax_scroll",
+    "file": "product-archive.php",
+    "section": "product_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Scroll to top after AJAX",
+    "description": "Disable - Enable scroll to top after AJAX."
+  },
+  {
+    "id": "ajax_shop",
+    "file": "product-archive.php",
+    "section": "product_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "AJAX shop",
+    "description": "Enable AJAX functionality for filter widgets, categories navigation, and pagination on the shop page."
+  },
+  {
+    "id": "ajax_variation_threshold",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "range",
+    "default": 30,
+    "name": "AJAX variation threshold",
+    "description": "Increase this value if you have a lot of variations and don't want to load them via AJAX. This also affects how swatches are displayed on the shop page. If a product has more variations than this threshold, swatches will not be shown on the shop page."
+  },
+  {
+    "id": "allow_upload_svg",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Allow SVG upload"
+  },
+  {
+    "id": "alt_auth_method",
+    "file": "api-integrations.php",
+    "section": "social_login_api_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Alternative login mechanism",
+    "description": "Enable it if you are redirected to my account page without signing in after click on the social login button."
+  },
+  {
+    "id": "android_browser_bar_color",
+    "file": "colors.php",
+    "section": "colors_section",
+    "type": "color",
+    "default": [],
+    "name": "Mobile browser top bar color"
+  },
+  {
+    "id": "attr_after_short_desc",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": false,
+    "name": "Show attributes table after short description",
+    "description": "You can display attributes table after of short description."
+  },
+  {
+    "id": "attribute_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Attribute\" label on products",
+    "description": "Your attribute labels will be displayed on the product image."
+  },
+  {
+    "id": "attribute_label_bg_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Attribute\" label background"
+  },
+  {
+    "id": "attribute_label_text_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Attribute\" label text color"
+  },
+  {
+    "id": "auto_update_translations",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Auto update translations"
+  },
+  {
+    "id": "base_hover_content",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "excerpt",
+    "name": "Hover content"
+  },
+  {
+    "id": "base_hover_mobile_click",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Open product on click on mobile",
+    "description": "If you disable this option, when user click on the product on mobile devices, it will see its description text and add to cart button. The product page will be opened on second click."
+  },
+  {
+    "id": "before_add_to_cart_content_type",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "buttons",
+    "default": "text",
+    "name": "Before \"Add to cart button\""
+  },
+  {
+    "id": "before_add_to_cart_html_block",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "behance_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Behance link"
+  },
+  {
+    "id": "blog-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Blog archive background"
+  },
+  {
+    "id": "blog-post-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Single post background"
+  },
+  {
+    "id": "blog_archive_hide_sidebar",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "blog_archive_hide_sidebar_mobile",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "blog_archive_hide_sidebar_tablet",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "blog_archive_layout",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "sidebar-right",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment for blog pages."
+  },
+  {
+    "id": "blog_archive_sidebar_width",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your blog pages sidebar"
+  },
+  {
+    "id": "blog_author_bio",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Author bio",
+    "description": "Display information about the post author"
+  },
+  {
+    "id": "blog_columns",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": 2,
+    "name": "Blog columns on desktop",
+    "description": "Number of columns for the blog grid."
+  },
+  {
+    "id": "blog_columns_mobile",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Blog columns on mobile",
+    "description": "Number of columns for the blog grid."
+  },
+  {
+    "id": "blog_columns_tablet",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Blog columns on tablet",
+    "description": "Number of columns for the blog grid."
+  },
+  {
+    "id": "blog_design",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "select",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default"
+    ],
+    "name": "Blog design",
+    "description": "Choose one of the blog designs available in the theme."
+  },
+  {
+    "id": "blog_excerpt",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "excerpt",
+    "name": "Posts excerpt",
+    "description": "If you set this option to \"Excerpt\" then you would be able to set a custom excerpt for each post or it will be cut from the post content. If you choose \"Full content\" then all content will be shown, or you can add the \"Read more button\" while editing the post and by doing this cut your excerpt length as you need."
+  },
+  {
+    "id": "blog_excerpt_length",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "text_input",
+    "default": 135,
+    "name": "Excerpt length",
+    "description": "Number of words or letters that will be displayed for each post if you use \"Excerpt\" mode and don't set custom excerpt for each post."
+  },
+  {
+    "id": "blog_hide_sidebar",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "blog_hide_sidebar_mobile",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "blog_hide_sidebar_tablet",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "blog_image_custom_height",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Height"
+  },
+  {
+    "id": "blog_image_custom_width",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Width"
+  },
+  {
+    "id": "blog_image_size",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "select",
+    "default": "large",
+    "name": "Images size"
+  },
+  {
+    "id": "blog_layout",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "buttons",
+    "default": "sidebar-right",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment for blog pages."
+  },
+  {
+    "id": "blog_masonry",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Masonry"
+  },
+  {
+    "id": "blog_navigation",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Posts navigation",
+    "description": "Next and previous posts links on single post page"
+  },
+  {
+    "id": "blog_pagination",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "pagination",
+    "name": "Blog pagination",
+    "description": "Choose a type for the pagination on your blog page."
+  },
+  {
+    "id": "blog_published_date",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Published date",
+    "description": "Display published date"
+  },
+  {
+    "id": "blog_related_posts",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Related posts",
+    "description": "Show related posts on single post page (by tags)"
+  },
+  {
+    "id": "blog_share",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share buttons",
+    "description": "Display share icons on single post page"
+  },
+  {
+    "id": "blog_sidebar_width",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your blog pages sidebar"
+  },
+  {
+    "id": "blog_spacing",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": 20,
+    "name": "Space between posts on desktop",
+    "description": "You can set the different spacing between posts on the blog page."
+  },
+  {
+    "id": "blog_spacing_mobile",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between posts on mobile",
+    "description": "You can set the different spacing between posts on the blog page."
+  },
+  {
+    "id": "blog_spacing_tablet",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between posts on tablet",
+    "description": "You can set the different spacing between posts on the blog page."
+  },
+  {
+    "id": "blog_style",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "shadow",
+    "name": "Blog style",
+    "description": "You can use flat style or add a background to your blog posts."
+  },
+  {
+    "id": "blog_with_shadow",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Add shadow"
+  },
+  {
+    "id": "blog_words_or_letters",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "buttons",
+    "default": "letter",
+    "name": "Excerpt length by words or letters",
+    "description": "Limit your excerpt text for posts by words or letters."
+  },
+  {
+    "id": "bluesky_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Bluesky link"
+  },
+  {
+    "id": "body-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Body background",
+    "description": "Set background for site body. Only for \"Boxed\" layouts."
+  },
+  {
+    "id": "brand_tab",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show tab with brand information",
+    "description": " If enabled you will see an additional tab with brand description on the single product page. Text will be taken from the \"Description\" field for each brand (attribute term)."
+  },
+  {
+    "id": "brand_tab_name",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Use brand name for tab title",
+    "description": "If you enable this option, the tab with the brand information will be called \"About [Brand name]\"."
+  },
+  {
+    "id": "brand_tab_priority",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "text_input",
+    "name": "Brand tab priority"
+  },
+  {
+    "id": "brands_attribute",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "select",
+    "default": "",
+    "name": "Brand attribute"
+  },
+  {
+    "id": "brands_under_title",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show product brands"
+  },
+  {
+    "id": "breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show breadcrumbs",
+    "description": "Displays a full chain of links to the current page."
+  },
+  {
+    "id": "breadcrumbs_separator",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "text_input",
+    "default": "/",
+    "name": "Breadcrumbs separator"
+  },
+  {
+    "id": "btns_default_bg",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-default-bgcolor",
+    "default": {
+      "idle": "#f7f7f7"
+    },
+    "name": "Default buttons background"
+  },
+  {
+    "id": "btns_default_bg_hover",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-default-bgcolor-hover",
+    "default": {
+      "idle": "#efefef"
+    },
+    "name": "Default buttons hover background"
+  },
+  {
+    "id": "btns_default_color_scheme",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Default buttons text color scheme"
+  },
+  {
+    "id": "btns_default_color_scheme_custom",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-default-color",
+    "default": [],
+    "name": "Custom default buttons text color scheme"
+  },
+  {
+    "id": "btns_default_color_scheme_hover",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Default buttons hover text color scheme"
+  },
+  {
+    "id": "btns_default_color_scheme_hover_custom",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-default-color-hover",
+    "default": [],
+    "name": "Custom default buttons hover text color scheme"
+  },
+  {
+    "id": "btns_default_padding",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "dimensions",
+    "name": "Padding"
+  },
+  {
+    "id": "btns_default_style",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "flat",
+    "name": "Default buttons styles",
+    "description": "Almost all standard buttons through the site"
+  },
+  {
+    "id": "btns_default_typography",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "typography",
+    "default": {
+      "font-family": "",
+      "color": "",
+      "font-size": "",
+      "font-weight": ""
+    },
+    "name": "Default buttons typography"
+  },
+  {
+    "id": "btns_shop_bg",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-accented-bgcolor",
+    "default": {
+      "idle": "#83b735"
+    },
+    "name": "Accent buttons background"
+  },
+  {
+    "id": "btns_shop_bg_hover",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-accented-bgcolor-hover",
+    "default": {
+      "idle": "#74a32f"
+    },
+    "name": "Accent buttons hover background"
+  },
+  {
+    "id": "btns_shop_color_scheme",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "light",
+    "name": "Accent buttons text color scheme"
+  },
+  {
+    "id": "btns_shop_color_scheme_custom",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-accented-color",
+    "default": [],
+    "name": "Custom shop buttons text color scheme"
+  },
+  {
+    "id": "btns_shop_color_scheme_hover",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "light",
+    "name": "Accent hover buttons text color scheme"
+  },
+  {
+    "id": "btns_shop_color_scheme_hover_custom",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "color",
+    "selector_var": "--btn-accented-color-hover",
+    "default": [],
+    "name": "Custom shop buttons hover text color scheme"
+  },
+  {
+    "id": "btns_shop_padding",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "dimensions",
+    "name": "Padding"
+  },
+  {
+    "id": "btns_shop_style",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "buttons",
+    "default": "3d",
+    "name": "Accent buttons styles",
+    "description": "\"Call to action\" buttons"
+  },
+  {
+    "id": "btns_shop_typography",
+    "file": "colors.php",
+    "section": "buttons_section",
+    "type": "typography",
+    "default": {
+      "font-family": "",
+      "color": "",
+      "font-size": "",
+      "font-weight": ""
+    },
+    "name": "Accent buttons typography"
+  },
+  {
+    "id": "carousel_arrows_hover_style",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "buttons",
+    "default": "1",
+    "name": "Hover style"
+  },
+  {
+    "id": "carousel_arrows_icon_type",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "buttons",
+    "default": "1",
+    "name": "Icon type"
+  },
+  {
+    "id": "carousel_arrows_position",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "buttons",
+    "default": "sep",
+    "name": "Position",
+    "description": "Set the global position of carousel arrows, which can be inherited or overwritten by each element's carousel."
+  },
+  {
+    "id": "carousel_arrows_sep_bg_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Background color"
+  },
+  {
+    "id": "carousel_arrows_sep_box_shadow_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Box shadow"
+  },
+  {
+    "id": "carousel_arrows_sep_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Color"
+  },
+  {
+    "id": "carousel_arrows_sep_icon_size",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Icon size"
+  },
+  {
+    "id": "carousel_arrows_sep_offset_h",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Offset horizontal"
+  },
+  {
+    "id": "carousel_arrows_sep_offset_v",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Offset vertical"
+  },
+  {
+    "id": "carousel_arrows_sep_radius_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": "",
+    "name": "Border"
+  },
+  {
+    "id": "carousel_arrows_sep_size",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Size"
+  },
+  {
+    "id": "carousel_arrows_together_bg_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Background color"
+  },
+  {
+    "id": "carousel_arrows_together_box_shadow_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Box shadow"
+  },
+  {
+    "id": "carousel_arrows_together_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Color"
+  },
+  {
+    "id": "carousel_arrows_together_gap",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Gap"
+  },
+  {
+    "id": "carousel_arrows_together_icon_size",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Icon size"
+  },
+  {
+    "id": "carousel_arrows_together_offset_h",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Offset horizontal"
+  },
+  {
+    "id": "carousel_arrows_together_offset_v",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Offset vertical"
+  },
+  {
+    "id": "carousel_arrows_together_radius_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": "",
+    "name": "Border"
+  },
+  {
+    "id": "carousel_arrows_together_size",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Size"
+  },
+  {
+    "id": "carousel_pagin_bg_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Background color"
+  },
+  {
+    "id": "carousel_pagin_radius_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": "",
+    "name": "Border"
+  },
+  {
+    "id": "carousel_pagin_size",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Size"
+  },
+  {
+    "id": "carousel_scrollbar_bg_color_group",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "group",
+    "default": [],
+    "name": "Background color"
+  },
+  {
+    "id": "carousel_scrollbar_height",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Scrollbar height"
+  },
+  {
+    "id": "carousel_scrollbar_width",
+    "file": "carousel.php",
+    "section": "general_carousel",
+    "type": "responsive_range",
+    "name": "Scrollbar width"
+  },
+  {
+    "id": "cart_totals_layout",
+    "file": "shop.php",
+    "section": "cart_section",
+    "type": "buttons",
+    "default": "layout-1",
+    "name": "Cart totals layout"
+  },
+  {
+    "id": "cat_desc_position",
+    "file": "product-archive.php",
+    "section": "product_archive_section",
+    "type": "buttons",
+    "default": "before",
+    "name": "Category description position",
+    "description": "You can change default products category description position and move it below the products."
+  },
+  {
+    "id": "catalog_mode",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Enable catalog mode",
+    "description": "You can hide all \"Add to cart\" buttons, cart widget, cart and checkout pages. This will allow you to showcase your products as an online catalog without ability to make a purchase."
+  },
+  {
+    "id": "categories_color_scheme",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "buttons",
+    "default": "default",
+    "name": "Categories color scheme"
+  },
+  {
+    "id": "categories_design",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "buttons",
+    "default": "default",
+    "name": "Categories design",
+    "description": "Choose one of those designs for categories"
+  },
+  {
+    "id": "categories_rounding",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "select",
+    "default": "",
+    "name": "Categories rounding"
+  },
+  {
+    "id": "categories_toggle",
+    "file": "product-archive.php",
+    "section": "widgets_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Toggle function for categories widget",
+    "description": "Turn it on to enable accordion JS for the WooCommerce Product Categories widget. Useful if you have a lot of categories and subcategories."
+  },
+  {
+    "id": "categories_under_title",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Show product category"
+  },
+  {
+    "id": "categories_with_shadow",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "buttons",
+    "default": "enable",
+    "name": "Categories with shadow"
+  },
+  {
+    "id": "cf7_js",
+    "file": "performance.php",
+    "section": "plugins_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Load \"Contact form 7\" JS files",
+    "description": "You can enable/disable this option globally. If you want to load them on the particular page only, you can create a special Theme Settings preset for this and add a condition for that page."
+  },
+  {
+    "id": "collapse_footer_widgets",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Collapse widgets on mobile",
+    "description": "Widgets added to the footer will be collapsed by default and opened when you click on their titles."
+  },
+  {
+    "id": "compare",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable compare"
+  },
+  {
+    "id": "compare_by_category",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Enable compare by category",
+    "description": "Group the products added to the compare list in order to compare them according to their categories."
+  },
+  {
+    "id": "compare_on_grid",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show button on product grid",
+    "description": "Display compare product button on all products grids and lists."
+  },
+  {
+    "id": "compare_page",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "select",
+    "default": 265,
+    "name": "Compare page",
+    "description": "Select a page for the compare table. It should contain the shortcode: [woodmart_compare]"
+  },
+  {
+    "id": "compare_save_button_state",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Save button state after adding in compare list"
+  },
+  {
+    "id": "content_after_add_to_cart",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "textarea",
+    "name": "Text"
+  },
+  {
+    "id": "content_before_add_to_cart",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "textarea",
+    "name": "Text"
+  },
+  {
+    "id": "cookies_info",
+    "file": "general.php",
+    "section": "cookie_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show cookies info",
+    "description": "Under EU privacy regulations, websites must make it clear to visitors what information about them is being stored. This specifically includes cookies. Turn on this option and user will see info box at the bottom of the page that your web-site is using cookies."
+  },
+  {
+    "id": "cookies_policy_page",
+    "file": "general.php",
+    "section": "cookie_section",
+    "type": "select",
+    "name": "Page with details",
+    "description": "Choose page that will contain detailed information about your Privacy Policy"
+  },
+  {
+    "id": "cookies_text",
+    "file": "general.php",
+    "section": "cookie_section",
+    "type": "textarea",
+    "name": "Popup text",
+    "description": "Place here some information about cookies usage that will be shown in the popup."
+  },
+  {
+    "id": "cookies_version",
+    "file": "general.php",
+    "section": "cookie_section",
+    "type": "text_input",
+    "default": 1,
+    "name": "Cookies version",
+    "description": "If you change your cookie policy information you can increase their version to show the popup to all visitors again."
+  },
+  {
+    "id": "copyrights",
+    "file": "footer.php",
+    "section": "copyrights_section",
+    "type": "textarea",
+    "default": "Based on <a href=\"http://woodmart.xtemos.com\"><strong>WoodMart</strong></a> theme© ",
+    "name": "Copyrights text",
+    "description": "Place here text you want to see in the copyrights area. You can use shortocdes. Ex.: [social_buttons]"
+  },
+  {
+    "id": "copyrights-layout",
+    "file": "footer.php",
+    "section": "copyrights_section",
+    "type": "buttons",
+    "default": "two-columns",
+    "name": "Copyrights layout",
+    "description": "Set different copyrights section layout."
+  },
+  {
+    "id": "copyrights2",
+    "file": "footer.php",
+    "section": "copyrights_section",
+    "type": "textarea",
+    "default": "<img src=\"",
+    "name": "Text next to copyrights",
+    "description": "You can use shortcodes. Ex.: [social_buttons] or place an HTML Block built with page builder there like [html_block id=\"258\"]"
+  },
+  {
+    "id": "css_backend",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Custom CSS for admin dashboard"
+  },
+  {
+    "id": "css_desktop",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Custom CSS for desktop"
+  },
+  {
+    "id": "css_mobile",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Custom CSS for mobile"
+  },
+  {
+    "id": "css_tablet",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Custom CSS for tablet"
+  },
+  {
+    "id": "css_wide_mobile",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Custom CSS for mobile landscape"
+  },
+  {
+    "id": "current_builder",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "buttons",
+    "default": "external",
+    "name": "Current builder",
+    "description": "Select which page builder you consider the primary one for your site. This will affect the import of dummy content and layouts."
+  },
+  {
+    "id": "custom_404_page",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "select",
+    "name": "Custom 404 page",
+    "description": "Select a page that will be shown as your default 404 error page."
+  },
+  {
+    "id": "custom_categories_rounding_size",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "responsive_range",
+    "name": "Custom categories rounding"
+  },
+  {
+    "id": "custom_css",
+    "file": "custom-css.php",
+    "section": "custom_css",
+    "type": "editor",
+    "name": "Global custom CSS"
+  },
+  {
+    "id": "custom_js",
+    "file": "custom-js.php",
+    "section": "custom_js",
+    "type": "editor",
+    "name": "Global custom JS"
+  },
+  {
+    "id": "custom_labels",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Custom labels",
+    "description": "Enables a custom post type for adding labels to products. You can find it under Dashboard → Products → Custom Labels."
+  },
+  {
+    "id": "custom_rounding_size",
+    "file": "colors.php",
+    "section": "styles_section",
+    "type": "responsive_range",
+    "name": "Custom rounding"
+  },
+  {
+    "id": "dark_version",
+    "file": "colors.php",
+    "section": "styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Dark theme",
+    "description": "Turn your global website colors to a dark scheme."
+  },
+  {
+    "id": "default_header",
+    "file": "general.php",
+    "section": "general_layout_section",
+    "type": "select",
+    "name": "Header",
+    "description": "Set your default header for all pages from the list of all headers created with our Header builder."
+  },
+  {
+    "id": "dequeue_scripts",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "text_input",
+    "name": "Dequeue scripts",
+    "description": "You can manually disable JS files from being loaded using their keys. Write their case separated with a comma. For example: woodmart-theme,elementor-frontend"
+  },
+  {
+    "id": "description_tab_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Description tab priority"
+  },
+  {
+    "id": "disable_copyrights",
+    "file": "footer.php",
+    "section": "copyrights_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Copyrights",
+    "description": "Turn on/off a section with your copyrights under the footer."
+  },
+  {
+    "id": "disable_footer",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Footer",
+    "description": "Enable/disable the footer on your website."
+  },
+  {
+    "id": "disable_gutenberg_css",
+    "file": "performance.php",
+    "section": "performance_css",
+    "type": "switcher",
+    "default": false,
+    "name": "Disable default Gutenberg blocks styles",
+    "description": "If you are not using default Gutenberg blocks you will not need these files to be loaded."
+  },
+  {
+    "id": "disable_owl_mobile_devices",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "switcher",
+    "default": false,
+    "name": "Disable Swiper slider script on mobile devices",
+    "description": "Using native browser scrolling feature on mobile devices may improve your page loading and performance on some devices. This option does not apply to the main product carousel and WoodMart slider."
+  },
+  {
+    "id": "disable_wordpress_lazy_loading",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "switcher",
+    "default": false,
+    "name": "Disable native WordPress lazy loading",
+    "description": "This option will remove attribute loading=“lazy” from all images on your website."
+  },
+  {
+    "id": "discord_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Discord link"
+  },
+  {
+    "id": "dribbble_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Dribbble link"
+  },
+  {
+    "id": "dummy_import",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Prebuilt websites page",
+    "description": "Show prebuilt websites page in the dashboard."
+  },
+  {
+    "id": "empty_cart_text",
+    "file": "shop.php",
+    "section": "cart_section",
+    "type": "textarea",
+    "default": "Before proceed to checkout you must add some products to your shopping cart. You will find a lot of interesting products on our \"Shop\" page.",
+    "name": "Empty cart text",
+    "description": "Text will be displayed if user don't add any products to cart"
+  },
+  {
+    "id": "empty_compare_text",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "textarea",
+    "default": "No products added in the compare list. You must add some products to compare them. You will find a lot of interesting products on our \"Shop\" page.",
+    "name": "Empty compare text",
+    "description": "Text will be displayed if user don't add any products to compare"
+  },
+  {
+    "id": "enable_additional_info_tab",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable additional info tab"
+  },
+  {
+    "id": "enable_description_tab",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable description tab"
+  },
+  {
+    "id": "enable_gutenberg_for_products",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Gutenberg editor for products",
+    "description": "Allows editing product content using the Gutenberg block editor."
+  },
+  {
+    "id": "enable_reviews_tab",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable reviews tab"
+  },
+  {
+    "id": "enqueue_posts_results",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": false,
+    "name": "Display results from blog",
+    "description": "Show search results from the blog below the product results."
+  },
+  {
+    "id": "fb_app_id",
+    "file": "api-integrations.php",
+    "section": "social_login_api_section",
+    "type": "text_input",
+    "name": "Facebook app ID"
+  },
+  {
+    "id": "fb_app_secret",
+    "file": "api-integrations.php",
+    "section": "social_login_api_section",
+    "type": "text_input",
+    "name": "Facebook app secret"
+  },
+  {
+    "id": "fb_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "#",
+    "name": "Facebook link"
+  },
+  {
+    "id": "fields_compare",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "select",
+    "default": [
+      "description",
+      "sku",
+      "availability"
+    ],
+    "name": "Select fields for compare table",
+    "description": "Choose which fields should be presented on the product compare page with table."
+  },
+  {
+    "id": "flickr_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Flickr link"
+  },
+  {
+    "id": "font_awesome_css",
+    "file": "performance.php",
+    "section": "fonts_section",
+    "type": "buttons",
+    "default": "not_use",
+    "name": "Font Awesome library",
+    "description": "You can force Font Awesome library to be loaded on all pages. This option works only if Elementor or WPBakery is active."
+  },
+  {
+    "id": "font_icon_woff2_preload",
+    "file": "performance.php",
+    "section": "fonts_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Preload key request for \"woodmart-font.woff2\"",
+    "description": "Enable this option if you see this warning in Google Pagespeed report."
+  },
+  {
+    "id": "footer-bar-bg",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "background",
+    "default": [
+      "#ffffff"
+    ],
+    "name": "Footer background",
+    "description": "You can set your footer section background color or upload your image."
+  },
+  {
+    "id": "footer-layout",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "buttons",
+    "default": 13,
+    "name": "Footer layout",
+    "description": "Choose your footer layout. Depending on the number of the columns you will have a different number of widget areas for the footer in Appearance->Widgets."
+  },
+  {
+    "id": "footer-style",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Footer text color",
+    "description": "Choose your footer color scheme"
+  },
+  {
+    "id": "footer_content_type",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "buttons",
+    "default": "widgets",
+    "name": "Footer content"
+  },
+  {
+    "id": "footer_html_block",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "form_bg",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "color",
+    "default": [],
+    "name": "Form background color"
+  },
+  {
+    "id": "form_border_width",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "buttons",
+    "default": 2,
+    "name": "Form border width",
+    "description": "Choose your form border width"
+  },
+  {
+    "id": "form_brd_color",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "color",
+    "default": [],
+    "name": "Form border color"
+  },
+  {
+    "id": "form_brd_color_focus",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "color",
+    "default": [],
+    "name": "Form border color focus"
+  },
+  {
+    "id": "form_color",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "color",
+    "default": [],
+    "name": "Form text color"
+  },
+  {
+    "id": "form_fields_style",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "buttons",
+    "default": "square",
+    "name": "Form fields style",
+    "description": "Choose your form style"
+  },
+  {
+    "id": "form_placeholder_color",
+    "file": "colors.php",
+    "section": "forms_section",
+    "type": "color",
+    "default": [],
+    "name": "Form placeholder color"
+  },
+  {
+    "id": "full_height_sidebar",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Full height sidebar",
+    "description": "If you have a lot of widgets added to the sidebar your single product page layout may look inconsistent. Try to enable this option in this situation."
+  },
+  {
+    "id": "full_search_content_html_block",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "select",
+    "name": "Search custom content"
+  },
+  {
+    "id": "full_search_content_text",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "textarea",
+    "name": "Search custom text",
+    "description": "You can display some products, posts, banners or other information in the header search area. To display extra content in the search, a special option needs to be enabled in the corresponding search element."
+  },
+  {
+    "id": "full_search_content_type",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "buttons",
+    "default": "content",
+    "name": "Search extra content"
+  },
+  {
+    "id": "github_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Github link"
+  },
+  {
+    "id": "goo_app_id",
+    "file": "api-integrations.php",
+    "section": "social_login_api_section",
+    "type": "text_input",
+    "name": "Google app ID"
+  },
+  {
+    "id": "goo_app_secret",
+    "file": "api-integrations.php",
+    "section": "social_login_api_section",
+    "type": "text_input",
+    "name": "Google app secret"
+  },
+  {
+    "id": "google_font_display",
+    "file": "performance.php",
+    "section": "fonts_section",
+    "type": "select",
+    "default": "swap",
+    "name": "\"font-display\" for text fonts"
+  },
+  {
+    "id": "google_map_api_key",
+    "file": "api-integrations.php",
+    "section": "google_api_section",
+    "type": "text_input",
+    "name": "Google map API key"
+  },
+  {
+    "id": "grid_gallery",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Product gallery",
+    "description": "Add the ability to view the product gallery on the products loop."
+  },
+  {
+    "id": "grid_gallery_control",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "hover",
+    "name": "Product gallery controls on desktop"
+  },
+  {
+    "id": "grid_gallery_enable_arrows",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "none",
+    "name": "Product gallery controls on mobile device"
+  },
+  {
+    "id": "grid_stock_progress_bar",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Stock progress bar",
+    "description": "Display a number of sold and in stock products as a progress bar."
+  },
+  {
+    "id": "grid_swatches_attribute",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "select",
+    "name": "Grid swatch attribute to display",
+    "description": "Choose the attribute that will be shown on the product grid."
+  },
+  {
+    "id": "header_banner",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Header banner",
+    "description": "Display a thin line above the header with your custom content. Useful for promotions and global messages."
+  },
+  {
+    "id": "header_banner_bg",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "background",
+    "name": "Banner background"
+  },
+  {
+    "id": "header_banner_color",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Banner text color",
+    "description": "Set light or dark text color scheme depending on the banner's background color."
+  },
+  {
+    "id": "header_banner_content_type",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "buttons",
+    "default": "text",
+    "name": "Banner content"
+  },
+  {
+    "id": "header_banner_height",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "range",
+    "default": 40,
+    "name": "Banner height for desktop",
+    "description": "The height for the banner area in pixels on desktop devices."
+  },
+  {
+    "id": "header_banner_html_block",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "header_banner_link",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "text_input",
+    "name": "Banner link",
+    "description": "The link will be added to the whole banner area."
+  },
+  {
+    "id": "header_banner_mobile_height",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "range",
+    "default": 40,
+    "name": "Banner height for tablet",
+    "description": "The height for the banner area in pixels on tablet devices."
+  },
+  {
+    "id": "header_banner_real_mobile_height",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "range",
+    "default": "",
+    "name": "Banner height for mobile",
+    "description": "The height for the banner area in pixels on mobile devices."
+  },
+  {
+    "id": "header_banner_shortcode",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "textarea",
+    "name": "Banner content"
+  },
+  {
+    "id": "header_banner_version",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "text_input",
+    "default": "1",
+    "name": "Banner version",
+    "description": "If you apply any changes to your banner settings or content you might want to force the banner to all visitors who already closed it again. In this case, you just need to increase the banner version."
+  },
+  {
+    "id": "header_close_btn",
+    "file": "general.php",
+    "section": "header_banner_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Close button",
+    "description": "Show close banner button"
+  },
+  {
+    "id": "hide_categories_product_count",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide product count on category"
+  },
+  {
+    "id": "hide_categories_subcategories",
+    "file": "product-archive.php",
+    "section": "categories_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide subcategories"
+  },
+  {
+    "id": "hide_larger_price",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide \"to\" price",
+    "description": "Hide a higher price for variable products. This option will work only if a plugin or custom code does not modify the price structure."
+  },
+  {
+    "id": "hide_main_sidebar",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "hide_main_sidebar_mobile",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "hide_main_sidebar_tablet",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "hide_price_filter",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide \"Price filter\" widget",
+    "description": "Enable this option if you want to remove the predefined \"Price filter\" widget from the shop page filters aria."
+  },
+  {
+    "id": "hide_sort_by",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide \"Sort by\" widget",
+    "description": "Enable this option if you want to remove the predefined \"Sort by\" widget from the shop page filters aria."
+  },
+  {
+    "id": "hide_tabs_titles",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "switcher",
+    "default": "1",
+    "name": "Hide tabs headings",
+    "description": "Don't show duplicated titles for product tabs."
+  },
+  {
+    "id": "hot_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Hot\" label on products",
+    "description": "Your products marked as \"Featured\" will have a badge with \"Hot\" label."
+  },
+  {
+    "id": "hot_label_bg_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Hot\" label background"
+  },
+  {
+    "id": "hot_label_text_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Hot\" label text color"
+  },
+  {
+    "id": "hover_image",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Hover image",
+    "description": "Disable - Enable hover image for products on the shop page."
+  },
+  {
+    "id": "icon_font",
+    "file": "typography.php",
+    "section": "icons_fonts_section",
+    "type": "icons_font",
+    "default": [
+      "font",
+      "1",
+      "weight",
+      "400"
+    ],
+    "name": "Icon fonts"
+  },
+  {
+    "id": "icons_font_display",
+    "file": "performance.php",
+    "section": "fonts_section",
+    "type": "select",
+    "default": "disable",
+    "name": "\"font-display\" for icon fonts"
+  },
+  {
+    "id": "image_action",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "zoom",
+    "name": "Main image click action",
+    "description": "Enable/disable zoom option or switch to photoswipe popup."
+  },
+  {
+    "id": "import_export",
+    "file": "import.php",
+    "section": "import_export",
+    "type": "import",
+    "name": "Import / Export"
+  },
+  {
+    "id": "insta_token",
+    "file": "api-integrations.php",
+    "section": "instagram_api_section",
+    "type": "instagram_api",
+    "name": "Connect instagram account"
+  },
+  {
+    "id": "isntagram_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "#",
+    "name": "Instagram"
+  },
+  {
+    "id": "js_ready",
+    "file": "custom-js.php",
+    "section": "custom_js",
+    "type": "editor",
+    "name": "On document ready",
+    "description": "Will be executed on $(document).ready()"
+  },
+  {
+    "id": "label_shape",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "buttons",
+    "default": "rounded",
+    "name": "Label shape"
+  },
+  {
+    "id": "lazy_custom_placeholder",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "upload",
+    "name": "Upload custom placeholder image",
+    "description": "Add your custom image placeholder that will be used before the original image will be loaded."
+  },
+  {
+    "id": "lazy_effect",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "buttons",
+    "default": "none",
+    "name": "Appearance effect"
+  },
+  {
+    "id": "lazy_loading",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "switcher",
+    "default": false,
+    "name": "Lazy loading for images",
+    "description": "Enable this option to optimize your images loading on the website. They will be loaded only when user will scroll the page."
+  },
+  {
+    "id": "lazy_loading_bg_images",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "switcher",
+    "default": false,
+    "name": "Lazy loading for background images",
+    "description": "Enables lazy loading for background images in Gutenberg blocks, improving performance by loading images only when they enter the viewport."
+  },
+  {
+    "id": "lazy_loading_offset",
+    "file": "performance.php",
+    "section": "performance_lazy_loading",
+    "type": "range",
+    "default": 0,
+    "name": "Offset",
+    "description": "Start load images X pixels before the page is scrolled to the item"
+  },
+  {
+    "id": "legacy_product_tabs_enabled",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "switcher",
+    "default": "1",
+    "name": "Legacy tabs",
+    "description": "Enables three optional product tabs on single product pages, which can be filled with plain text or HTML-blocks. Leave the field empty to disable the tab."
+  },
+  {
+    "id": "light_wpb_css",
+    "file": "performance.php",
+    "section": "plugins_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Use simplified WPBakery styles",
+    "description": "Replace the default WPBakery frontend stylesheet with the simplified stylesheet"
+  },
+  {
+    "id": "link-color",
+    "file": "colors.php",
+    "section": "general_links",
+    "type": "color",
+    "selector_var": "--wd-link-color",
+    "default": {
+      "idle": "#333333"
+    },
+    "name": "Color",
+    "description": "Set the color for links on your pages, posts and products content."
+  },
+  {
+    "id": "link_1_icon",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "upload",
+    "name": "Custom button icon"
+  },
+  {
+    "id": "link_1_text",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button text"
+  },
+  {
+    "id": "link_1_url",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button URL"
+  },
+  {
+    "id": "link_2_icon",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "upload",
+    "name": "Custom button icon"
+  },
+  {
+    "id": "link_2_text",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button text"
+  },
+  {
+    "id": "link_2_url",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button URL"
+  },
+  {
+    "id": "link_3_icon",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "upload",
+    "name": "Custom button icon"
+  },
+  {
+    "id": "link_3_text",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button text"
+  },
+  {
+    "id": "link_3_url",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button URL"
+  },
+  {
+    "id": "link_4_icon",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "upload",
+    "name": "Custom button icon"
+  },
+  {
+    "id": "link_4_text",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button text"
+  },
+  {
+    "id": "link_4_url",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button URL"
+  },
+  {
+    "id": "link_5_icon",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "upload",
+    "name": "Custom button icon"
+  },
+  {
+    "id": "link_5_text",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button text"
+  },
+  {
+    "id": "link_5_url",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "text_input",
+    "name": "Custom button URL"
+  },
+  {
+    "id": "link_underline_color_group",
+    "file": "colors.php",
+    "section": "general_links",
+    "type": "group",
+    "default": [],
+    "name": "Underlining color"
+  },
+  {
+    "id": "link_underline_style_group",
+    "file": "colors.php",
+    "section": "general_links",
+    "type": "group",
+    "default": "",
+    "name": "Underlining style"
+  },
+  {
+    "id": "linkedin_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "LinkedIn link"
+  },
+  {
+    "id": "load_more_button_page_url",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Keep the page number in the URL",
+    "description": "Enable this option if you want to change the page number in the URL when you click on the “Load more” button."
+  },
+  {
+    "id": "load_text_domain",
+    "file": "performance.php",
+    "section": "performance_other",
+    "type": "switcher",
+    "default": false,
+    "name": "Load text domain",
+    "description": "Enable it to load translations from all possible locations. Usually needs to be disabled so the translation will be loaded from the system folder only wp-content/languages/themes and the performance will be better."
+  },
+  {
+    "id": "local_google_fonts",
+    "file": "performance.php",
+    "section": "fonts_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Load Google Fonts locally",
+    "description": "Store Google fonts on your server for improved performance and GDPR compliance. Only fonts selected in Theme Options are downloaded. Fonts chosen in individual elements will still load from the CDN. Note: Saving Theme Settings may take a few seconds while fonts are being downloaded."
+  },
+  {
+    "id": "login_prices",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Login to see add to cart and prices",
+    "description": "You can restrict shopping functions only for logged in customers."
+  },
+  {
+    "id": "login_text",
+    "file": "login.php",
+    "section": "login_section",
+    "type": "textarea",
+    "default": "",
+    "name": "Login text",
+    "description": "Show some information about login on your web-site"
+  },
+  {
+    "id": "login_title",
+    "file": "login.php",
+    "section": "login_section",
+    "type": "text_input",
+    "default": "Login",
+    "name": "Login title"
+  },
+  {
+    "id": "main_gallery_center_mode",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": false,
+    "name": "Center mode in main gallery"
+  },
+  {
+    "id": "main_gallery_on_mobile",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": true,
+    "name": "Carousel on mobile"
+  },
+  {
+    "id": "main_gallery_on_tablet",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": true,
+    "name": "Carousel on tablet"
+  },
+  {
+    "id": "main_layout",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "buttons",
+    "default": "sidebar-right",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment."
+  },
+  {
+    "id": "maintenance_access_key",
+    "file": "maintenance.php",
+    "section": "maintenance",
+    "type": "text_input",
+    "default": "",
+    "name": "Access key for maintenance mode",
+    "description": "You can pass a special GET parameter to suppress the maintenance mode. For example, https://website.com/?suppress_maintenance"
+  },
+  {
+    "id": "maintenance_mode",
+    "file": "maintenance.php",
+    "section": "maintenance",
+    "type": "switcher",
+    "default": false,
+    "name": "Enable maintenance mode",
+    "description": "If enabled you need to create maintenance page in Dashboard - Pages - Add new. Choose \"Template\" to be \"Maintenance\" in \"Page attributes\". Or you can import the page from our demo in \"Prebuilt websites\" page"
+  },
+  {
+    "id": "mini_cart_quantity",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Quantity input on shopping cart widget",
+    "description": "Give your customers an ability to change the number of products in the cart directly from the shopping cart widget."
+  },
+  {
+    "id": "mobile_categories_close_btn",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Mobile categories show close button"
+  },
+  {
+    "id": "mobile_categories_color_scheme",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default"
+    ],
+    "name": "Mobile categories color scheme"
+  },
+  {
+    "id": "mobile_categories_drilldown_animation",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": "slide",
+    "name": "Mobile categories drilldown animation"
+  },
+  {
+    "id": "mobile_categories_layout",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": "accordion",
+    "name": "Mobile categories layout"
+  },
+  {
+    "id": "mobile_categories_menu_layout",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": "dropdown",
+    "name": "Mobile categories menu layout"
+  },
+  {
+    "id": "mobile_categories_position",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": "left",
+    "name": "Mobile categories position"
+  },
+  {
+    "id": "mobile_categories_submenu_opening_action",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "buttons",
+    "default": "only_arrow",
+    "name": "Mobile subcategories opening action"
+  },
+  {
+    "id": "mobile_optimization",
+    "file": "performance.php",
+    "section": "performance_other",
+    "type": "switcher",
+    "default": false,
+    "name": "Mobile DOM optimization (experimental)",
+    "description": "You can reduce the number of DOM elements on mobile devices. This option currently removes all HTML tags from the desktop header version on mobile devices."
+  },
+  {
+    "id": "mobile_single_sticky_add_to_cart",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky add to cart on mobile",
+    "description": "You can leave this option for desktop only or enable it for all devices sizes."
+  },
+  {
+    "id": "multi_custom_fonts",
+    "file": "typography.php",
+    "section": "custom_fonts_section",
+    "type": "custom_fonts",
+    "name": "Custom fonts"
+  },
+  {
+    "id": "my_account_links",
+    "file": "login.php",
+    "section": "dashboard_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Dashboard icons menu",
+    "description": "Adds icons blocks to the my account page as a navigation."
+  },
+  {
+    "id": "navigation-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "name": "Header font",
+    "description": "Typography options for site header elements."
+  },
+  {
+    "id": "negative_gap",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "buttons",
+    "default": "enabled",
+    "name": "Align Elementor content with the site container",
+    "description": "Overrides the default Elementor options to align the content with the width of your site container. This option will also need to be disabled if you plan to use the \"Elementor Full Width\" page template."
+  },
+  {
+    "id": "new_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"New\" label on products",
+    "description": "This label is displayed for products if you enabled this option for particular items."
+  },
+  {
+    "id": "new_label_bg_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"New\" label background"
+  },
+  {
+    "id": "new_label_days_after_create",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "range",
+    "default": 0,
+    "name": "Mark product as \"New\" for period",
+    "description": "Set a number of days to keep your products marked as \"New\" after creation."
+  },
+  {
+    "id": "new_label_text_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"New\" label text color"
+  },
+  {
+    "id": "ok_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "OK link"
+  },
+  {
+    "id": "page-title-color",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default"
+    ],
+    "name": "Text color for page title",
+    "description": "You can set text different color depending on its background. It can be light or dark."
+  },
+  {
+    "id": "page-title-design",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default",
+      "image",
+      "/settings/page-heading/default.jpg"
+    ],
+    "name": "Page title design",
+    "description": "Select page title section design or disable it completely on all pages."
+  },
+  {
+    "id": "page-title-size",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "hint",
+      "<img data-src=\"",
+      "page-title-size-default.jpg\" alt=\"\">",
+      "value",
+      "default"
+    ],
+    "name": "Page title size",
+    "description": "You can set different sizes for your page titles."
+  },
+  {
+    "id": "page_comments",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show comments on pages"
+  },
+  {
+    "id": "page_title_tag",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "select",
+    "default": "default",
+    "name": "Title tag",
+    "description": "Choose which HTML tag to use for the page title."
+  },
+  {
+    "id": "pages-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "All pages background"
+  },
+  {
+    "id": "pagination_main_gallery",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": false,
+    "name": "Main carousel with pagination"
+  },
+  {
+    "id": "parts_btn",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Read more button",
+    "description": "Display \"Continue reading\" button "
+  },
+  {
+    "id": "parts_meta",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Meta information",
+    "description": "Display categories, share icons, author and replies"
+  },
+  {
+    "id": "parts_published_date",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Published date",
+    "description": "Display published date"
+  },
+  {
+    "id": "parts_text",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Post text",
+    "description": "Display post excerpt"
+  },
+  {
+    "id": "parts_title",
+    "file": "blog.php",
+    "section": "blog_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Title for posts",
+    "description": "Display post title"
+  },
+  {
+    "id": "per_page_links",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Products per page links",
+    "description": "Allow customers to change number of products per page"
+  },
+  {
+    "id": "per_page_options",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "text_input",
+    "default": "9,12,18,24",
+    "name": "Products per page variations",
+    "description": "For ex.: 12,24,36,-1. Use -1 to show all products on the page"
+  },
+  {
+    "id": "per_row_columns_selector",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Number of columns selector",
+    "description": "Allow customers to change number of columns per row"
+  },
+  {
+    "id": "percentage_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Sale\" label in percentage",
+    "description": "Works with Simple, Variable and External products only."
+  },
+  {
+    "id": "photoswipe_icon",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show \"Click to enlarge\" icon",
+    "description": "Click to open image in popup and swipe to zoom"
+  },
+  {
+    "id": "pinterest_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "#",
+    "name": "Pinterest link"
+  },
+  {
+    "id": "popular_requests",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "textarea",
+    "default": "",
+    "name": "Popular requests",
+    "description": "Show quick buttons under the search form with popular search requests. To display requests in the search, a special option needs to be enabled in the corresponding search element. Separate words with new lines."
+  },
+  {
+    "id": "popup-background",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "background",
+    "default": [
+      "#111111",
+      "repeat",
+      "no-repeat",
+      "size",
+      "contain",
+      "position",
+      "left center"
+    ],
+    "name": "Popup background",
+    "description": "Set background image or color for promo popup"
+  },
+  {
+    "id": "popup_color_scheme",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Popup text color",
+    "description": "Set light or dark text color scheme depending on the promo popup background color."
+  },
+  {
+    "id": "popup_event",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "buttons",
+    "default": "time",
+    "name": "Show popup after"
+  },
+  {
+    "id": "popup_html_block",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "popup_padding",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "responsive_range",
+    "name": "Popup padding",
+    "description": "Set padding of the promo popup in pixels or percentages. The default value is 30px."
+  },
+  {
+    "id": "popup_pages",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "range",
+    "default": 0,
+    "name": "Show after number of pages visited",
+    "description": "You can choose how many pages the user should visit before the popup will be shown."
+  },
+  {
+    "id": "popup_scroll",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "range",
+    "default": 1000,
+    "name": "Show after user scroll down the page",
+    "description": "Set the number of pixels users have to scroll down before popup opens"
+  },
+  {
+    "id": "popup_text",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "textarea",
+    "name": "Text"
+  },
+  {
+    "id": "popup_width",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "range",
+    "default": 800,
+    "name": "Popup width",
+    "description": "Set width of the promo popup in pixels."
+  },
+  {
+    "id": "portfolio",
+    "file": "portfolio.php",
+    "section": "portfolio_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Portfolio",
+    "description": "Enable/disable portfolio on your website."
+  },
+  {
+    "id": "portfolio-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Portfolio archive background"
+  },
+  {
+    "id": "portfolio-project-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Single project background"
+  },
+  {
+    "id": "portfolio_archive_hide_sidebar",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "portfolio_archive_hide_sidebar_mobile",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "portfolio_archive_hide_sidebar_tablet",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "portfolio_archive_layout",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "sidebar-right",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment for portfolio pages."
+  },
+  {
+    "id": "portfolio_archive_sidebar_width",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your portfolio pages sidebar"
+  },
+  {
+    "id": "portfolio_cat_slug",
+    "file": "portfolio.php",
+    "section": "portfolio_section",
+    "type": "text_input",
+    "name": "Portfolio category URL slug",
+    "description": "IMPORTANT: You need to go to WordPress Settings -> Permalinks and resave them to apply these settings."
+  },
+  {
+    "id": "portfolio_filters_type",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "links",
+    "name": "Categories filters",
+    "description": "You can switch between links that will lead to project categories and masonry filters within one page only. Or turn off the filters completely."
+  },
+  {
+    "id": "portfolio_full_width",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Full width portfolio",
+    "description": "Makes the container 100% width of the page."
+  },
+  {
+    "id": "portfolio_item_slug",
+    "file": "portfolio.php",
+    "section": "portfolio_section",
+    "type": "text_input",
+    "name": "Portfolio project URL slug",
+    "description": "IMPORTANT: You need to go to WordPress Settings -> Permalinks and resave them to apply these settings."
+  },
+  {
+    "id": "portfolio_navigation",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Projects navigation",
+    "description": "Next and previous projects links on single project page"
+  },
+  {
+    "id": "portfolio_page",
+    "file": "portfolio.php",
+    "section": "portfolio_section",
+    "type": "select",
+    "name": "Portfolio page",
+    "description": "You need to create an empty page and select from the dropdown. It will be used as a root page for your portfolio archives."
+  },
+  {
+    "id": "portfolio_pagination",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "load_more",
+    "name": "Portfolio pagination",
+    "description": "Choose a type for the pagination on your portfolio page."
+  },
+  {
+    "id": "portfolio_related",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Related projects",
+    "description": "Show related projects carousel."
+  },
+  {
+    "id": "portfolio_spacing",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": 0,
+    "name": "Space between projects on desktop",
+    "description": "You can set different spacing between blocks on portfolio page"
+  },
+  {
+    "id": "portfolio_spacing_mobile",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between projects on mobile",
+    "description": "You can set different spacing between blocks on portfolio page"
+  },
+  {
+    "id": "portfolio_spacing_tablet",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between projects on tablet",
+    "description": "You can set different spacing between blocks on portfolio page"
+  },
+  {
+    "id": "portoflio_filters",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show categories filters",
+    "description": "Display categories list that allows you to filter your portfolio projects."
+  },
+  {
+    "id": "portoflio_image_custom_height",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Height"
+  },
+  {
+    "id": "portoflio_image_custom_width",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Width"
+  },
+  {
+    "id": "portoflio_image_size",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "select",
+    "default": "large",
+    "name": "Images size"
+  },
+  {
+    "id": "portoflio_order",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "select",
+    "default": "DESC",
+    "name": "Portfolio order",
+    "description": "Choose ascending or descending order."
+  },
+  {
+    "id": "portoflio_orderby",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "select",
+    "default": "date",
+    "name": "Portfolio order by",
+    "description": "Select a parameter for projects order."
+  },
+  {
+    "id": "portoflio_per_page",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "text_input",
+    "default": 6,
+    "name": "Items per page",
+    "description": "Number of portfolio projects that will be displayed on one page."
+  },
+  {
+    "id": "portoflio_style",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "hover",
+    "name": "Portfolio style",
+    "description": "You can use different styles for your projects."
+  },
+  {
+    "id": "post-titles-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "name": "Entities names font",
+    "description": "Set titles for posts, products, categories and projects."
+  },
+  {
+    "id": "prefooter_area",
+    "file": "footer.php",
+    "section": "prefooter_section",
+    "type": "textarea",
+    "default": "",
+    "name": "Text"
+  },
+  {
+    "id": "prefooter_content_type",
+    "file": "footer.php",
+    "section": "prefooter_section",
+    "type": "buttons",
+    "default": "text",
+    "name": "Prefooter content"
+  },
+  {
+    "id": "prefooter_html_block",
+    "file": "footer.php",
+    "section": "prefooter_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "preload_lcp_image",
+    "file": "performance.php",
+    "section": "lcp_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Preload LCP Image",
+    "description": "Adds priority loading for the Largest Contentful Paint (LCP) image. The image is set in the meta boxes of each page to speed up the display of the main content."
+  },
+  {
+    "id": "preloader",
+    "file": "performance.php",
+    "section": "preloader_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Preloader",
+    "description": "Enable preloader animation while loading your website content. Useful when you move all the CSS to the footer."
+  },
+  {
+    "id": "preloader_background_color",
+    "file": "performance.php",
+    "section": "preloader_section",
+    "type": "color",
+    "default": {
+      "idle": "#ffffff"
+    },
+    "name": "Background for loader screen"
+  },
+  {
+    "id": "preloader_color_scheme",
+    "file": "performance.php",
+    "section": "preloader_section",
+    "type": "buttons",
+    "default": "dark",
+    "name": "Preloader color scheme"
+  },
+  {
+    "id": "preloader_image",
+    "file": "performance.php",
+    "section": "preloader_section",
+    "type": "upload",
+    "name": "Custom animated loader",
+    "description": "Upload a custom animated image that will replace the default theme preloader."
+  },
+  {
+    "id": "primary-color",
+    "file": "colors.php",
+    "section": "colors_section",
+    "type": "color",
+    "selector_var": "--wd-primary-color",
+    "default": {
+      "idle": "#83b735"
+    },
+    "name": "Primary color",
+    "description": "Pick a background color for the theme buttons and other colored elements."
+  },
+  {
+    "id": "primary-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "name": "Title font",
+    "description": "Set typography for titles (h1, h2, h3, h4, h5, h6)."
+  },
+  {
+    "id": "product-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Single product background",
+    "description": "Set background for all product pages. You can also specify different background for the particular product while editing it."
+  },
+  {
+    "id": "product_accordion_state",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "first",
+    "name": "Accordion state"
+  },
+  {
+    "id": "product_brand_location",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "buttons",
+    "default": "about_title",
+    "name": "Brand position on the product page",
+    "description": "Select a position of the brand image on the single product page."
+  },
+  {
+    "id": "product_countdown",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": false,
+    "name": "Countdown timer",
+    "description": "Show timer for products that have scheduled date for the sale price"
+  },
+  {
+    "id": "product_custom_hover",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "select",
+    "name": "Custom product layout for grid"
+  },
+  {
+    "id": "product_custom_list",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "select",
+    "name": "Custom product layout for list"
+  },
+  {
+    "id": "product_design",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default",
+      "image",
+      "/settings/product-page/product-page-default.jpg"
+    ],
+    "name": "Product page design",
+    "description": "Choose between different predefined designs"
+  },
+  {
+    "id": "product_images_captions",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": false,
+    "name": "Images captions on Photo Swipe lightbox",
+    "description": "Display caption texts below images when you open the photoswipe popup. Captions can be added to your images via the Media library."
+  },
+  {
+    "id": "product_loop_wishlist",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show button on products in loop",
+    "description": "Display wishlist product button on all products grids and lists."
+  },
+  {
+    "id": "product_page_brand",
+    "file": "shop.php",
+    "section": "brands_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show brand on the single product page",
+    "description": "You can disable/enable product's brand image on the single page."
+  },
+  {
+    "id": "product_page_breadcrumbs",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": "1",
+    "name": "Breadcrumbs on product page"
+  },
+  {
+    "id": "product_quantity",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Quantity input on product",
+    "description": "Show quantity input on product hover and quick shop where the layout is allowing it. It can be shown on the following product hovers: \"Standard button\", \"Quick\", \"Full width button\", \"List\"."
+  },
+  {
+    "id": "product_share",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show share buttons",
+    "description": "Display share buttons icons on the single product page."
+  },
+  {
+    "id": "product_share_type",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "buttons",
+    "default": "share",
+    "name": "Share buttons type",
+    "description": "You can switch between share and follow buttons on the single product page."
+  },
+  {
+    "id": "product_short_description",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable short description",
+    "description": "Enable/disable short description text in the product's summary block."
+  },
+  {
+    "id": "product_show_meta",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "buttons",
+    "default": "add_to_cart",
+    "name": "Show product meta",
+    "description": "Categories, tags, SKU"
+  },
+  {
+    "id": "product_slider_auto_height",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": false,
+    "name": "Main carousel auto height",
+    "description": "Useful when you have product images with different height."
+  },
+  {
+    "id": "product_sticky",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky product",
+    "description": "If you turn on this option, the section with description will be sticky when you scroll the page. In case when the description is higher than images, the images section will be fixed instead."
+  },
+  {
+    "id": "product_summary_shadow",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Add shadow to product summary block",
+    "description": "Useful when you set background color for the single product page to gray for example."
+  },
+  {
+    "id": "product_tabs_layout",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "tabs",
+    "name": "Tabs layout",
+    "description": "Select which style for products tabs do you need."
+  },
+  {
+    "id": "product_tabs_location",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "buttons",
+    "default": "standard",
+    "name": "Tabs location"
+  },
+  {
+    "id": "product_title_lines_limit",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "none",
+    "name": "Product title lines limit",
+    "description": "Specify the maximum number of product title lines if it does not fit on one line."
+  },
+  {
+    "id": "products_background",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "color",
+    "default": {
+      "idle": ""
+    },
+    "name": "Custom products background color",
+    "description": "Set custom background color for products."
+  },
+  {
+    "id": "products_bordered_grid",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "name": "Products border",
+    "description": "Add borders between all product loop items, except for product elements, which have their own options."
+  },
+  {
+    "id": "products_bordered_grid_style",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "outside",
+    "name": "Border position"
+  },
+  {
+    "id": "products_color_scheme",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "default",
+    "name": "Products color scheme"
+  },
+  {
+    "id": "products_columns",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Products columns on desktop",
+    "description": "How many products you want to show per row"
+  },
+  {
+    "id": "products_columns_mobile",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": 2,
+    "name": "Products columns on mobile",
+    "description": "How many products you want to show per row on mobile devices"
+  },
+  {
+    "id": "products_columns_tablet",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Products columns on tablet",
+    "description": "How many products you want to show per row"
+  },
+  {
+    "id": "products_columns_variations",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "select",
+    "default": [],
+    "name": "Available products columns variations",
+    "description": "What columns users may select to be displayed on the product page"
+  },
+  {
+    "id": "products_different_sizes",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Products grid with different sizes",
+    "description": "In this situation, some of the products will be twice bigger in width than others. Recommended to use with 6 columns grid only."
+  },
+  {
+    "id": "products_hover",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "base",
+    "name": "Predefined product layout for grid",
+    "description": "Choose one of those predefined product layouts for grid."
+  },
+  {
+    "id": "products_hover_type",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "predefined",
+    "name": "Product layout type for grid"
+  },
+  {
+    "id": "products_list_spacing",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": 30,
+    "name": "Space between list products on desktop",
+    "description": "You can set different spacing between list products on shop page"
+  },
+  {
+    "id": "products_list_spacing_mobile",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between list products on mobile",
+    "description": "You can set different spacing between list products on shop page"
+  },
+  {
+    "id": "products_list_spacing_tablet",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between list products on tablet",
+    "description": "You can set different spacing between list products on shop page"
+  },
+  {
+    "id": "products_masonry",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Masonry",
+    "description": "Useful if your products have different height."
+  },
+  {
+    "id": "products_nav",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": "1",
+    "name": "Products navigation"
+  },
+  {
+    "id": "products_shadow",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "name": "Products shadow",
+    "description": "Add a shadow to product loop items if the initial product style did not have one. Product elements have their own shadow control."
+  },
+  {
+    "id": "products_spacing",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": 20,
+    "name": "Space between grid products on desktop",
+    "description": "You can set different spacing between grid products on shop page"
+  },
+  {
+    "id": "products_spacing_mobile",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between grid products on mobile",
+    "description": "You can set different spacing between grid products on shop page"
+  },
+  {
+    "id": "products_spacing_tablet",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between grid products on tablet",
+    "description": "You can set different spacing between grid products on shop page"
+  },
+  {
+    "id": "products_with_background",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "name": "Products background",
+    "description": "Add background to all product loop items, except product elements, which have their own options."
+  },
+  {
+    "id": "projects_columns",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Projects columns on desktop",
+    "description": "How many projects you want to show per row"
+  },
+  {
+    "id": "projects_columns_mobile",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Projects columns on mobile",
+    "description": "How many projects you want to show per row"
+  },
+  {
+    "id": "projects_columns_tablet",
+    "file": "portfolio.php",
+    "section": "portfolio_archive_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Projects columns on tablet",
+    "description": "How many projects you want to show per row"
+  },
+  {
+    "id": "promo_popup",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Enable promo popup",
+    "description": "Show promo popup to users when they enter the site."
+  },
+  {
+    "id": "promo_popup_content_type",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "buttons",
+    "default": "html_block",
+    "name": "Promo popup content"
+  },
+  {
+    "id": "promo_popup_hide_mobile",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Hide on mobile devices",
+    "description": "You can disable this option on mobile devices completely."
+  },
+  {
+    "id": "promo_timeout",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "text_input",
+    "default": "2000",
+    "name": "Popup delay",
+    "description": "Show popup after some time (in milliseconds)."
+  },
+  {
+    "id": "promo_version",
+    "file": "general.php",
+    "section": "promo_popup_section",
+    "type": "text_input",
+    "default": 1,
+    "name": "Popup version",
+    "description": "If you apply any changes to your popup settings or content you might want to force the popup to all visitors who already closed it again. In this case, you just need to increase the banner version."
+  },
+  {
+    "id": "quick_shop_clear_action",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "buttons",
+    "default": "none",
+    "name": "Clear variation"
+  },
+  {
+    "id": "quick_shop_variable",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Quick shop\" for variable products",
+    "description": "Allow your users to purchase variable products directly from the shop page."
+  },
+  {
+    "id": "quick_shop_variable_type",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "buttons",
+    "default": "select_options",
+    "name": "\"Quick shop\" type",
+    "description": "Choose the type of adding product variation to the cart on the product grid."
+  },
+  {
+    "id": "quick_view",
+    "file": "shop.php",
+    "section": "quick_view_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Quick view",
+    "description": "Enable Quick view option. Ability to see the product information with AJAX."
+  },
+  {
+    "id": "quick_view_layout",
+    "file": "shop.php",
+    "section": "quick_view_section",
+    "type": "buttons",
+    "default": "horizontal",
+    "name": "Quick view layout",
+    "description": "Choose between horizontal and vertical layouts for the quick view window."
+  },
+  {
+    "id": "quick_view_variable",
+    "file": "shop.php",
+    "section": "quick_view_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show variations on quick view",
+    "description": "Enable Quick view option for variable products. Will allow your users to purchase variable products directly from the quick view."
+  },
+  {
+    "id": "quickview_width",
+    "file": "shop.php",
+    "section": "quick_view_section",
+    "type": "range",
+    "default": 920,
+    "name": "Quick view width",
+    "description": "Set width of the quick view in pixels."
+  },
+  {
+    "id": "rankmath_pages_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Rank Math breadcrumbs for pages"
+  },
+  {
+    "id": "rankmath_shop_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Rank Math breadcrumbs for shop"
+  },
+  {
+    "id": "reg_text",
+    "file": "login.php",
+    "section": "login_section",
+    "type": "textarea",
+    "default": "Registering for this site allows you to access your order status and history. Just fill in the fields below, and we\\",
+    "name": "Registration text",
+    "description": "Show some information about registration on your web-site"
+  },
+  {
+    "id": "reg_title",
+    "file": "login.php",
+    "section": "login_section",
+    "type": "text_input",
+    "default": "Register",
+    "name": "Registration title"
+  },
+  {
+    "id": "related_product_columns",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "buttons",
+    "default": 4,
+    "name": "Product columns",
+    "description": "How many products you want to show per row."
+  },
+  {
+    "id": "related_product_columns_mobile",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Product columns",
+    "description": "How many products you want to show per row."
+  },
+  {
+    "id": "related_product_columns_tablet",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Product columns",
+    "description": "How many products you want to show per row."
+  },
+  {
+    "id": "related_product_count",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "text_input",
+    "default": 8,
+    "name": "Product count",
+    "description": "The total number of products to display."
+  },
+  {
+    "id": "related_product_view",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "buttons",
+    "default": "slider",
+    "name": "Product view",
+    "description": "You can set different view mode for the related products. These settings will be applied for upsells products as well."
+  },
+  {
+    "id": "related_products",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show related products",
+    "description": "Related products is a section that pulls products from your store that share the same tags or categories as the current product."
+  },
+  {
+    "id": "relevanssi_search",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "0",
+    "name": "Use Relevanssi for AJAX search"
+  },
+  {
+    "id": "remove_jquery_migrate",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "switcher",
+    "default": false,
+    "name": "Remove jQuery Migrate",
+    "description": "Remove jQuery Migrate eliminates a JS file and can improve load time."
+  },
+  {
+    "id": "reset",
+    "file": "import.php",
+    "section": "import_export",
+    "type": "reset",
+    "name": "Reset to default"
+  },
+  {
+    "id": "rev_slider_inherit_theme_font",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Slider Revolution inherit theme font"
+  },
+  {
+    "id": "reviews_tab_priority",
+    "file": "product.php",
+    "section": "product_tabs",
+    "type": "text_input",
+    "name": "Reviews tab priority"
+  },
+  {
+    "id": "rocket_delay_js_exclusions",
+    "file": "performance.php",
+    "section": "plugins_section",
+    "type": "switcher",
+    "default": false,
+    "name": "WP Rocket delay JS exclusions",
+    "description": "Add a list of JS files that don’t need to be delayed to the exclusion list for WP Rocket. It contains JS files for elements like header, mobile menu, and other elements that usually need to be active right after opening the page."
+  },
+  {
+    "id": "rounding_size",
+    "file": "colors.php",
+    "section": "styles_section",
+    "type": "buttons",
+    "default": "none",
+    "name": "Rounding",
+    "description": "Change global site elements rounding. It also can be overwritten in each individual element by the same option."
+  },
+  {
+    "id": "sale_countdown_variable",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": false,
+    "name": "Countdown for variable products",
+    "description": "Sale end date will be based on the first variation date of the product."
+  },
+  {
+    "id": "sale_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Sale\" label on products",
+    "description": "Your sale products will have a badge with \"Sale\" label."
+  },
+  {
+    "id": "sale_label_bg_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Sale\" label background"
+  },
+  {
+    "id": "sale_label_text_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Sale\" label text color"
+  },
+  {
+    "id": "scripts_always_use",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "select",
+    "default": [],
+    "name": "Scripts always load",
+    "description": "You can manually load some initialization scripts on all pages."
+  },
+  {
+    "id": "scripts_not_use",
+    "file": "performance.php",
+    "section": "performance_js",
+    "type": "select",
+    "default": [],
+    "name": "Scripts never load",
+    "description": "You can manually unload some initialization scripts on all pages."
+  },
+  {
+    "id": "scroll_top_btn",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Scroll to top button",
+    "description": "This button moves you to the top of the page when you click it."
+  },
+  {
+    "id": "search_by_product_attributes",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "0",
+    "name": "Search by product attributes"
+  },
+  {
+    "id": "search_by_product_brands",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "0",
+    "name": "Search by product brands"
+  },
+  {
+    "id": "search_by_product_categories",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "0",
+    "name": "Search by product categories"
+  },
+  {
+    "id": "search_by_product_tag",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "0",
+    "name": "Search by product tag"
+  },
+  {
+    "id": "search_by_sku",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "switcher",
+    "default": "1",
+    "name": "Search by product SKU"
+  },
+  {
+    "id": "search_posts_results_column",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "range",
+    "default": 2,
+    "name": "Number of columns for blog results"
+  },
+  {
+    "id": "search_synonyms",
+    "file": "general.php",
+    "section": "general_search",
+    "type": "textarea",
+    "default": "",
+    "name": "Synonyms",
+    "description": "Add synonyms to search queries to broaden the products search results. Format: ”key = value 1, value 2”. Each group of synonyms starts on a new line. For example, if you add “shirt = polo, jersey” to the synonym list, a search for “shirt” will automatically be converted into a search that matches products containing either “shirt”, ”polo” or ”jersey”. Synonyms are one-way. If you need both directions, add the synonym in reverse: “jersey = shirt”."
+  },
+  {
+    "id": "secondary-color",
+    "file": "colors.php",
+    "section": "colors_section",
+    "type": "color",
+    "selector_var": "--wd-alternative-color",
+    "default": {
+      "idle": "#fbbc34"
+    },
+    "name": "Secondary color",
+    "description": "Color for page builder elements options where \"Secondary color\" was chosen."
+  },
+  {
+    "id": "secondary-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "name": "Secondary font",
+    "description": "Typography for page builder elements options where \"Secondary font\" was chosen or used custom CSS class \"font-alt\"."
+  },
+  {
+    "id": "seopress_pages_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "SEOPress breadcrumbs for pages"
+  },
+  {
+    "id": "seopress_shop_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "SEOPress breadcrumbs for shop"
+  },
+  {
+    "id": "share_email",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": false,
+    "name": "Email for share links"
+  },
+  {
+    "id": "share_fb",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share in Facebook"
+  },
+  {
+    "id": "share_linkedin",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share in LinkedIn"
+  },
+  {
+    "id": "share_ok",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": false,
+    "name": "Share in OK"
+  },
+  {
+    "id": "share_pinterest",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share in Pinterest"
+  },
+  {
+    "id": "share_tg",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share in Telegram"
+  },
+  {
+    "id": "share_twitter",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": "1",
+    "name": "Share in X"
+  },
+  {
+    "id": "share_viber",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": false,
+    "name": "Share in Viber"
+  },
+  {
+    "id": "share_vk",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": false,
+    "name": "Share in VK"
+  },
+  {
+    "id": "share_whatsapp",
+    "file": "social.php",
+    "section": "social_share",
+    "type": "switcher",
+    "default": false,
+    "name": "Share in Whatsapp"
+  },
+  {
+    "id": "shop-background",
+    "file": "colors.php",
+    "section": "pages_bg_section",
+    "type": "background",
+    "default": [],
+    "name": "Product archive background"
+  },
+  {
+    "id": "shop_categories",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Categories in page title",
+    "description": "This categories menu is generated automatically based on all categories in the shop. You are not able to manage this menu as other WordPress menus."
+  },
+  {
+    "id": "shop_categories_ancestors",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show current category ancestors",
+    "description": "If you visit category Man, for example, only man's subcategories will be shown in the page title like T-shirts, Coats, Shoes etc."
+  },
+  {
+    "id": "shop_countdown",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Countdown timer",
+    "description": "Show timer for products that have scheduled date for the sale price"
+  },
+  {
+    "id": "shop_filters",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Shop filters",
+    "description": "Enable shop filters widget's area above the products."
+  },
+  {
+    "id": "shop_filters_always_open",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Shop filters area always opened on desktop",
+    "description": "If you enable this option the shop filters will be always opened on the shop page."
+  },
+  {
+    "id": "shop_filters_always_open_mobile",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Shop filters area always opened on mobile",
+    "description": "If you enable this option the shop filters will be always opened on the shop page."
+  },
+  {
+    "id": "shop_filters_always_open_tablet",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Shop filters area always opened on tablet",
+    "description": "If you enable this option the shop filters will be always opened on the shop page."
+  },
+  {
+    "id": "shop_filters_close",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Stop close filters after click",
+    "description": "This option will prevent filters area from closing when you click on certain filter links."
+  },
+  {
+    "id": "shop_filters_columns",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Shop filters columns on desktop"
+  },
+  {
+    "id": "shop_filters_columns_mobile",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Shop filters columns on mobile"
+  },
+  {
+    "id": "shop_filters_columns_tablet",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "auto",
+    "name": "Shop filters columns on tablet"
+  },
+  {
+    "id": "shop_filters_content",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "select",
+    "name": "Shop filters HTML Block"
+  },
+  {
+    "id": "shop_filters_spacing",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": 30,
+    "name": "Space between widgets on desktop"
+  },
+  {
+    "id": "shop_filters_spacing_mobile",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between widgets on mobile"
+  },
+  {
+    "id": "shop_filters_spacing_tablet",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "",
+    "name": "Space between widgets on tablet"
+  },
+  {
+    "id": "shop_filters_type",
+    "file": "product-archive.php",
+    "section": "shop_filters_section",
+    "type": "buttons",
+    "default": "widgets",
+    "name": "Shop filters content type",
+    "description": "You can use widgets or custom HTML block with our Product filters page builder element."
+  },
+  {
+    "id": "shop_hide_sidebar",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "shop_hide_sidebar_desktop",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar from the page and show it nicely with a button click."
+  },
+  {
+    "id": "shop_hide_sidebar_tablet",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet devices and show it nicely with a button click."
+  },
+  {
+    "id": "shop_layout",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "buttons",
+    "default": "sidebar-left",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment for shop pages."
+  },
+  {
+    "id": "shop_page_breadcrumbs",
+    "file": "product-archive.php",
+    "section": "product_archive_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Breadcrumbs on shop page"
+  },
+  {
+    "id": "shop_page_title_categories_exclude",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "select",
+    "name": "Exclude categories"
+  },
+  {
+    "id": "shop_page_title_hide_empty_categories",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Hide empty categories"
+  },
+  {
+    "id": "shop_pagination",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "pagination",
+    "name": "Products pagination",
+    "description": "Choose a type for the pagination on your shop page."
+  },
+  {
+    "id": "shop_per_page",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "text_input",
+    "default": 12,
+    "name": "Products per page",
+    "description": "Number of products per page"
+  },
+  {
+    "id": "shop_products_count",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show products count for each category"
+  },
+  {
+    "id": "shop_sidebar_width",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your shop pages sidebar"
+  },
+  {
+    "id": "shop_title",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Shop title",
+    "description": "Show title for shop page, product categories or tags."
+  },
+  {
+    "id": "shop_view",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "buttons",
+    "default": "grid",
+    "name": "Grid"
+  },
+  {
+    "id": "shop_widgets_collapse",
+    "file": "product-archive.php",
+    "section": "widgets_section",
+    "type": "buttons",
+    "default": "disable",
+    "name": "Shop sidebar widgets collapse",
+    "description": "“Filters only” variant works with WoodMart Layered Navigation widgets."
+  },
+  {
+    "id": "show_categories_neighbors",
+    "file": "product-archive.php",
+    "section": "shop_page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show category neighbors if there is no children",
+    "description": "If the category you visit doesn't contain any subcategories, the page title menu will display this category's neighbors categories."
+  },
+  {
+    "id": "show_empty_star_rating",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show empty star rating",
+    "description": "Show empty star rating even if the product has no ratings."
+  },
+  {
+    "id": "show_filtered_variation_image",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show variation image based on filter selection",
+    "description": "Displays the selected variation image based on the chosen filter instead of the default product image."
+  },
+  {
+    "id": "show_more_products_btn",
+    "file": "shop.php",
+    "section": "compare_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Show \"Compare more products\" buttons",
+    "description": "Display a button that leads to the selected category."
+  },
+  {
+    "id": "show_product_brand",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": "0",
+    "name": "Show product brands"
+  },
+  {
+    "id": "show_reviews_count",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show reviews count"
+  },
+  {
+    "id": "show_sku_in_cart",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU on cart page"
+  },
+  {
+    "id": "show_sku_in_checkout_page",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU on checkout page"
+  },
+  {
+    "id": "show_sku_in_email_order",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU in customer order received email"
+  },
+  {
+    "id": "show_sku_in_mini_cart",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU in mini cart"
+  },
+  {
+    "id": "show_sku_in_thank_you_page",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU on order details"
+  },
+  {
+    "id": "show_sku_on_ajax",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU on search AJAX results"
+  },
+  {
+    "id": "show_stock_quantity_on_grid",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show stock quantity"
+  },
+  {
+    "id": "sidebar_width",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your pages sidebar"
+  },
+  {
+    "id": "single_ajax_add_to_cart",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "AJAX Add to cart",
+    "description": "Turn on the AJAX add to cart option on the single product page. Will not work with plugins that add some custom fields to the add to cart form."
+  },
+  {
+    "id": "single_breadcrumbs_position",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "value",
+      "default"
+    ],
+    "name": "Position",
+    "description": "Set different position for breadcrumbs section on your product's page."
+  },
+  {
+    "id": "single_full_width",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Full width product page",
+    "description": "Stretch the single product page content."
+  },
+  {
+    "id": "single_portfolio_header",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "select",
+    "default": "none",
+    "name": "Custom single project header",
+    "description": "You can use different header for your single portfolio page."
+  },
+  {
+    "id": "single_portfolio_hide_sidebar",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "single_portfolio_hide_sidebar_mobile",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "single_portfolio_hide_sidebar_tablet",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "single_portfolio_layout",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "buttons",
+    "default": "sidebar-right",
+    "name": "Sidebar position",
+    "description": "Select main content and sidebar alignment for project pages."
+  },
+  {
+    "id": "single_portfolio_sidebar_width",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your project pages sidebar"
+  },
+  {
+    "id": "single_portfolio_title_in_page_title",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Project name in page title",
+    "description": "Display project title instead of portfolio page title in page heading"
+  },
+  {
+    "id": "single_post_builder_post_data",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "select",
+    "name": "Select preview post for builder",
+    "description": "The information from this post will be used as an example while you are working with the post template and Elementor."
+  },
+  {
+    "id": "single_post_design",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "buttons",
+    "default": [
+      "name",
+      "Default",
+      "woodmart",
+      "hint",
+      "<img data-src=\"",
+      "blog-single-post-design-default.jpg\" alt=\"\">",
+      "value",
+      "default"
+    ],
+    "name": "Single post design",
+    "description": "You can use different design for your single post page."
+  },
+  {
+    "id": "single_post_header",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "select",
+    "default": "none",
+    "name": "Custom single post header",
+    "description": "You can use different header for your single post page."
+  },
+  {
+    "id": "single_post_justified_gallery",
+    "file": "blog.php",
+    "section": "blog_singe_post_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Justify gallery",
+    "description": "This option will replace standard WordPress gallery with “Justified gallery” JS library."
+  },
+  {
+    "id": "single_product_builder_post_data",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "select",
+    "name": "Select preview product for builder",
+    "description": "The information from this product will be used as an example while you work with the product template in the page builder."
+  },
+  {
+    "id": "single_product_gallery_column_desktop",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": 1,
+    "name": "Columns on desktop"
+  },
+  {
+    "id": "single_product_gallery_column_mobile",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "",
+    "name": "Columns on mobile"
+  },
+  {
+    "id": "single_product_gallery_column_tablet",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "",
+    "name": "Columns on tablet"
+  },
+  {
+    "id": "single_product_grid_column_desktop",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "",
+    "name": "Columns on desktop"
+  },
+  {
+    "id": "single_product_grid_column_mobile",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "",
+    "name": "Columns on mobile"
+  },
+  {
+    "id": "single_product_grid_column_tablet",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "",
+    "name": "Columns on tablet"
+  },
+  {
+    "id": "single_product_grid_columns_gap",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "responsive_range",
+    "name": "Gallery gap"
+  },
+  {
+    "id": "single_product_header",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "select",
+    "default": "none",
+    "name": "Custom single product header",
+    "description": "You can use different header for your single product page."
+  },
+  {
+    "id": "single_product_hide_sidebar",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Off canvas sidebar for desktop",
+    "description": "You can hide the sidebar on desktop and show it nicely with a button click."
+  },
+  {
+    "id": "single_product_hide_sidebar_mobile",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for mobile",
+    "description": "You can hide the sidebar on mobile devices and show it nicely with a button click."
+  },
+  {
+    "id": "single_product_hide_sidebar_tablet",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Off canvas sidebar for tablet",
+    "description": "You can hide the sidebar on tablet and show it nicely with a button click."
+  },
+  {
+    "id": "single_product_layout",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "buttons",
+    "default": "full-width",
+    "name": "Single product sidebar",
+    "description": "Select main Tab content and sidebar alignment for single product pages."
+  },
+  {
+    "id": "single_product_style",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "buttons",
+    "default": 2,
+    "name": "Product page layout",
+    "description": "You can choose different page layout depending on the product image size you need"
+  },
+  {
+    "id": "single_product_swatches_limit",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Limit swatches on single product",
+    "description": "Collapse swatches list on the single product to save space in case a product has too many variations."
+  },
+  {
+    "id": "single_product_swatches_limit_count",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "range",
+    "default": 10,
+    "name": "Number of visible swatches on single product"
+  },
+  {
+    "id": "single_product_thumbnails_gallery_height",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "responsive_range",
+    "name": "Thumbnails gallery height"
+  },
+  {
+    "id": "single_product_thumbnails_gallery_image_width",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "text_input",
+    "default": 150,
+    "name": "Thumbnails image width"
+  },
+  {
+    "id": "single_product_thumbnails_gallery_width",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "responsive_range",
+    "name": "Thumbnails gallery width"
+  },
+  {
+    "id": "single_product_thumbnails_items_desktop",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": 4,
+    "name": "Thumbnails per slide on desktop"
+  },
+  {
+    "id": "single_product_thumbnails_items_mobile",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": 3,
+    "name": "Thumbnails per slide on mobile"
+  },
+  {
+    "id": "single_product_thumbnails_items_tablet",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": 4,
+    "name": "Thumbnails per slide on tablet"
+  },
+  {
+    "id": "single_product_thumbnails_vertical_items",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": 3,
+    "name": "Thumbnails per slide on desktop"
+  },
+  {
+    "id": "single_product_thumbnails_wrap_in_mobile_devices",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "switcher",
+    "default": true,
+    "name": "Thumbnails position bottom on mobile devices"
+  },
+  {
+    "id": "single_product_variations_price",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Remove duplicate price for variable product",
+    "description": "When you will select any variation, the price on the single product page will be updated with an actual variation price."
+  },
+  {
+    "id": "single_project_builder_post_data",
+    "file": "portfolio.php",
+    "section": "portfolio_singe_project_section",
+    "type": "select",
+    "name": "Select preview project for builder",
+    "description": "The information from this portfolio will be used as an example while you are working with the portfolio template and Elementor."
+  },
+  {
+    "id": "single_sidebar_width",
+    "file": "product.php",
+    "section": "single_product_section",
+    "type": "buttons",
+    "default": 3,
+    "name": "Sidebar size",
+    "description": "You can set different sizes for your single product pages sidebar"
+  },
+  {
+    "id": "single_sticky_add_to_cart",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky add to cart",
+    "description": "Add to cart section will be displayed at the bottom of your screen when you scroll down the page."
+  },
+  {
+    "id": "single_stock_progress_bar",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "switcher",
+    "default": false,
+    "name": "Stock progress bar",
+    "description": "Display a number of sold and in stock products as a progress bar."
+  },
+  {
+    "id": "site_custom_width",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "range",
+    "default": 1222,
+    "name": "Custom width in pixels",
+    "description": "Specify your custom website container width in pixels."
+  },
+  {
+    "id": "site_viewport",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "select",
+    "default": "not_scalable",
+    "name": "Viewport tag",
+    "description": "Default viewport tag:"
+  },
+  {
+    "id": "site_width",
+    "file": "general-layout.php",
+    "section": "general_layout_section",
+    "type": "select",
+    "default": "full-width",
+    "name": "Site width",
+    "description": "You can make your content wrapper boxed, full width or set your custom width in pixels."
+  },
+  {
+    "id": "size_guides",
+    "file": "shop.php",
+    "section": "shop_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable size guides"
+  },
+  {
+    "id": "sku_under_title",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show SKU"
+  },
+  {
+    "id": "snapchat_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Snapchat link"
+  },
+  {
+    "id": "social_email_links",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "switcher",
+    "default": false,
+    "name": "Email for social links"
+  },
+  {
+    "id": "soundcloud_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "SoundCloud link"
+  },
+  {
+    "id": "spotify_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Spotify link"
+  },
+  {
+    "id": "sticky_add_to_cart_height_desktop",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "range",
+    "default": 95,
+    "name": "Height on desktop"
+  },
+  {
+    "id": "sticky_add_to_cart_height_mobile",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "range",
+    "default": 42,
+    "name": "Height on mobile"
+  },
+  {
+    "id": "sticky_add_to_cart_height_tablet",
+    "file": "product.php",
+    "section": "single_product_add_to_cart_section",
+    "type": "range",
+    "default": 95,
+    "name": "Height on tablet"
+  },
+  {
+    "id": "sticky_filter_button",
+    "file": "product-archive.php",
+    "section": "shop_sidebar_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky off canvas sidebar button",
+    "description": "Display the filters button fixed on the screen for mobile and tablet devices."
+  },
+  {
+    "id": "sticky_footer",
+    "file": "footer.php",
+    "section": "footer_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky footer",
+    "description": "The footer will be displayed behind the content of the page and will be visible when user scrolls to the bottom on the page."
+  },
+  {
+    "id": "sticky_social",
+    "file": "social.php",
+    "section": "social_profiles",
+    "type": "switcher",
+    "default": false,
+    "name": "Sticky social links",
+    "description": "Social buttons will be fixed on the screen when you scroll the page."
+  },
+  {
+    "id": "sticky_social_position",
+    "file": "social.php",
+    "section": "social_profiles",
+    "type": "buttons",
+    "default": "right",
+    "name": "Sticky social links position"
+  },
+  {
+    "id": "sticky_social_type",
+    "file": "social.php",
+    "section": "social_profiles",
+    "type": "buttons",
+    "default": "follow",
+    "name": "Sticky social links type"
+  },
+  {
+    "id": "sticky_toolbar",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "switcher",
+    "default": true,
+    "name": "Enable sticky navbar",
+    "description": "Sticky navigation toolbar will be shown at the bottom on mobile devices."
+  },
+  {
+    "id": "sticky_toolbar_fields",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "select",
+    "default": [
+      "shop",
+      "sidebar",
+      "wishlist",
+      "cart",
+      "account"
+    ],
+    "name": "Select buttons",
+    "description": "Choose which buttons will be used for sticky navbar."
+  },
+  {
+    "id": "sticky_toolbar_label",
+    "file": "general.php",
+    "section": "general_navbar_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Navbar labels",
+    "description": "Show/hide labels under icons in the mobile navbar."
+  },
+  {
+    "id": "stock_label",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "\"Out of stock\" label on products",
+    "description": "Your out of stock products will have a badge with \"Sold out\" label."
+  },
+  {
+    "id": "stock_label_bg_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Out of stock\" label background"
+  },
+  {
+    "id": "stock_label_text_color",
+    "file": "shop.php",
+    "section": "product_labels_section",
+    "type": "color",
+    "default": [],
+    "name": "\"Out of stock\" label text color"
+  },
+  {
+    "id": "stock_status_design",
+    "file": "product.php",
+    "section": "product_elements",
+    "type": "buttons",
+    "default": "default",
+    "name": "Stock status design"
+  },
+  {
+    "id": "stock_status_position",
+    "file": "product-archive.php",
+    "section": "products_styles_section",
+    "type": "buttons",
+    "default": "thumbnail",
+    "name": "Stock status position"
+  },
+  {
+    "id": "stretch_product_desktop",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Even product grid for desktop",
+    "description": "Align the product hover content to the bottom of the products row."
+  },
+  {
+    "id": "stretch_product_mobile",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Even product grid for mobile",
+    "description": "Align the product hover content to the bottom of the products row."
+  },
+  {
+    "id": "stretch_product_tablet",
+    "file": "product-archive.php",
+    "section": "products_grid_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Even product grid for tablet",
+    "description": "Align the product hover content to the bottom of the products row."
+  },
+  {
+    "id": "styles_always_use",
+    "file": "performance.php",
+    "section": "performance_css",
+    "type": "select",
+    "default": [],
+    "name": "Styles always load",
+    "description": "You can manually load some styles on all pages."
+  },
+  {
+    "id": "styles_inline_size_limit",
+    "file": "performance.php",
+    "section": "performance_css",
+    "type": "range",
+    "default": 40,
+    "name": "Inline styles size limit",
+    "description": "Sets the maximum total size of CSS that can be inlined instead of loaded as external files."
+  },
+  {
+    "id": "styles_not_use",
+    "file": "performance.php",
+    "section": "performance_css",
+    "type": "select",
+    "default": [],
+    "name": "Styles never load",
+    "description": "You can manually unload some styles on all pages."
+  },
+  {
+    "id": "success_notice_bg_color",
+    "file": "colors.php",
+    "section": "notices_section",
+    "type": "color",
+    "selector_var": "--notices-success-bg",
+    "default": {
+      "idle": "#459647"
+    },
+    "name": "Success notice background color"
+  },
+  {
+    "id": "success_notice_test_color",
+    "file": "colors.php",
+    "section": "notices_section",
+    "type": "color",
+    "selector_var": "--notices-success-color",
+    "default": {
+      "idle": "#fff"
+    },
+    "name": "Success notice text color"
+  },
+  {
+    "id": "swatches_labels_name",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Show selected option name on desktop and tablet",
+    "description": "Replace the variation swatch tooltip with the text label next to the attribute title."
+  },
+  {
+    "id": "swatches_limit",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Limit swatches on grid",
+    "description": "Collapse swatches list on the product grid to save space in case a product has too many variations."
+  },
+  {
+    "id": "swatches_limit_count",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "range",
+    "default": 5,
+    "name": "Number of visible swatches on grid"
+  },
+  {
+    "id": "swatches_scroll_top_desktop",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Scroll to top on variation select [desktop]",
+    "description": "When you turn on this option and click on some variation with image, the page will be scrolled up to show that variation image in the main product gallery."
+  },
+  {
+    "id": "swatches_scroll_top_mobile",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Scroll to top on variation select [mobile]",
+    "description": "When you turn on this option and click on some variation with image, the page will be scrolled up to show that variation image in the main product gallery."
+  },
+  {
+    "id": "swatches_use_variation_images",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Use images from product variations",
+    "description": "Swatches buttons will be filled with images chosen for product variations and not with images uploaded to attribute terms."
+  },
+  {
+    "id": "text-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "default": {
+      "font-family": "System font stack",
+      "color": "#767676",
+      "font-size": "14",
+      "font-weight": "400"
+    },
+    "name": "Text font",
+    "description": "Set general font for site content. This font will also be applied to other typography options if they are not set."
+  },
+  {
+    "id": "tg_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Telegram link"
+  },
+  {
+    "id": "thank_you_page_content_type",
+    "file": "shop.php",
+    "section": "thank_you_page_section",
+    "type": "buttons",
+    "default": "text",
+    "name": "Extra content for \"Thank you page\""
+  },
+  {
+    "id": "thank_you_page_default_content",
+    "file": "shop.php",
+    "section": "thank_you_page_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Default \"Thank you page\" content",
+    "description": "If you use custom extra content you can disable default WooCommerce order details on the thank you page"
+  },
+  {
+    "id": "thank_you_page_extra_content",
+    "file": "shop.php",
+    "section": "thank_you_page_section",
+    "type": "textarea",
+    "name": "Text"
+  },
+  {
+    "id": "thank_you_page_html_block",
+    "file": "shop.php",
+    "section": "thank_you_page_section",
+    "type": "select",
+    "name": "HTML Block"
+  },
+  {
+    "id": "theme_admin_bar_menu",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Theme admin bar menu",
+    "description": "Show theme menu in the WordPress admin bar."
+  },
+  {
+    "id": "threads_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Threads link"
+  },
+  {
+    "id": "thums_position",
+    "file": "product.php",
+    "section": "product_images",
+    "type": "buttons",
+    "default": "left",
+    "name": "Gallery layout"
+  },
+  {
+    "id": "tiktok_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "TikTok link"
+  },
+  {
+    "id": "title-background",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "background",
+    "default": [
+      "#0a0a0a",
+      "position",
+      "center center",
+      "size",
+      "cover"
+    ],
+    "name": "Pages title background",
+    "description": "Set background image or color, that will be used as a default for all page titles, shop page and blog."
+  },
+  {
+    "id": "tumblr_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Tumblr link"
+  },
+  {
+    "id": "twitter_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "#",
+    "name": "X link"
+  },
+  {
+    "id": "typekit_fonts",
+    "file": "typography.php",
+    "section": "typekit_section",
+    "type": "text_input",
+    "name": "Adobe font face",
+    "description": "Example: futura-pt, lato"
+  },
+  {
+    "id": "typekit_id",
+    "file": "typography.php",
+    "section": "typekit_section",
+    "type": "text_input",
+    "name": "Adobe project IDs"
+  },
+  {
+    "id": "update_cart_quantity_change",
+    "file": "shop.php",
+    "section": "cart_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Update cart on quantity change",
+    "description": "When this option is enabled the cart will be refreshed automatically when you increase/decrease the product quantity."
+  },
+  {
+    "id": "upsells_position",
+    "file": "product.php",
+    "section": "single_product_related_section",
+    "type": "buttons",
+    "default": "standard",
+    "name": "Upsells products position",
+    "description": "If use \"Sidebar\" be sure that you have enabled it for the product page layout"
+  },
+  {
+    "id": "variation_gallery",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Additional variations images",
+    "description": "Add an ability to upload additional images for each variation in variable products."
+  },
+  {
+    "id": "variation_gallery_storage_method",
+    "file": "shop.php",
+    "section": "variable_products_section",
+    "type": "buttons",
+    "default": "new",
+    "name": "Data storage method",
+    "description": "If you have problems with import/export of the additional variations images data, you need to use \"Variations products meta\" method."
+  },
+  {
+    "id": "viber_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Viber link"
+  },
+  {
+    "id": "vimeo_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Vimeo link"
+  },
+  {
+    "id": "vk_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "VK link"
+  },
+  {
+    "id": "warning_notice_bg_color",
+    "file": "colors.php",
+    "section": "notices_section",
+    "type": "color",
+    "selector_var": "--notices-warning-bg",
+    "default": {
+      "idle": "#E0B252"
+    },
+    "name": "Warning notice background color"
+  },
+  {
+    "id": "warning_notice_test_color",
+    "file": "colors.php",
+    "section": "notices_section",
+    "type": "color",
+    "selector_var": "--notices-warning-color",
+    "default": {
+      "idle": "#fff"
+    },
+    "name": "Warning notice text color"
+  },
+  {
+    "id": "whatsapp_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "WhatsApp link"
+  },
+  {
+    "id": "white_label",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": false,
+    "name": "White label",
+    "description": "Hide most of the \"WoodMart\" and \"Xtemos\" attributions."
+  },
+  {
+    "id": "white_label_appearance_screenshot",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "upload",
+    "name": "Appearance screenshot",
+    "description": "Recommended size: 1200x900 (px). Theme preview image that will be displayed in Dashboard -> Appearance -> Themes."
+  },
+  {
+    "id": "white_label_changelog_tab",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Changelog page",
+    "description": "Show changelog page in the dashboard."
+  },
+  {
+    "id": "white_label_dashboard_logo",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "upload",
+    "name": "Dashboard header logo",
+    "description": "Recommended size: 170x45 (px). Logo image that will be displayed in dashboard header on theme pages."
+  },
+  {
+    "id": "white_label_dashboard_text",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "textarea",
+    "default": "",
+    "name": "Welcome page text",
+    "description": "Text displayed in Dashboard -> WoodMart."
+  },
+  {
+    "id": "white_label_dashboard_title",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Welcome page title",
+    "description": "Heading displayed in Dashboard -> WoodMart."
+  },
+  {
+    "id": "white_label_sidebar_icon_logo",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "upload",
+    "name": "Dashboard sidebar & admin bar logo",
+    "description": "Recommended size: 20x20 (px). Icons that will be displayed in Wordpress dashboard admin bar and sidebar."
+  },
+  {
+    "id": "white_label_theme_hints",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Theme settings hints",
+    "description": "Show hints displayed next to the theme settings option name."
+  },
+  {
+    "id": "white_label_theme_license_tab",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Theme license page",
+    "description": "Show theme license page in the dashboard."
+  },
+  {
+    "id": "white_label_theme_name",
+    "file": "white-label.php",
+    "section": "white_label_section",
+    "type": "text_input",
+    "default": "",
+    "name": "Theme name",
+    "description": "Replaces all instances of \"WoodMart\""
+  },
+  {
+    "id": "widget-titles-font",
+    "file": "typography.php",
+    "section": "typography_section",
+    "type": "typography",
+    "name": "Widget titles font",
+    "description": "Typography options for widget titles."
+  },
+  {
+    "id": "widget_heights",
+    "file": "product-archive.php",
+    "section": "widgets_section",
+    "type": "range",
+    "default": 223,
+    "name": "Height for filters widgets",
+    "description": "Set widgets height in pixels."
+  },
+  {
+    "id": "widget_title_tag",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "select",
+    "default": "h5",
+    "name": "Widget title tag",
+    "description": "Choose which HTML tag to use in widget title."
+  },
+  {
+    "id": "widgets_scroll",
+    "file": "product-archive.php",
+    "section": "widgets_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Scroll for filters widgets",
+    "description": "You can limit your Layered Navigation widgets by height and enable nice scroll for them. Useful if you have a lot of product colors/sizes or other attributes for filters."
+  },
+  {
+    "id": "wishlist",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable wishlist"
+  },
+  {
+    "id": "wishlist_bulk_action",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Bulk actions",
+    "description": "Enable the ability to bulk move or remove products in the wishlist."
+  },
+  {
+    "id": "wishlist_empty_text",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "textarea",
+    "default": "You don\\",
+    "name": "Empty wishlist text",
+    "description": "Text will be displayed if user don't add any products to wishlist."
+  },
+  {
+    "id": "wishlist_expanded",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Enable multiple wishlists",
+    "description": "Allows customers to organize favorite products into multiple wishlists based on their interest"
+  },
+  {
+    "id": "wishlist_logged",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Only for logged in",
+    "description": "Disable wishlist for guests customers."
+  },
+  {
+    "id": "wishlist_page",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "select",
+    "default": 267,
+    "name": "Wishlist page",
+    "description": "Select a page for the wishlist table. It should contain the shortcode: [woodmart_wishlist]"
+  },
+  {
+    "id": "wishlist_save_button_state",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "switcher",
+    "default": "0",
+    "name": "Save button state after adding to the wishlist",
+    "description": "You can enable this option to show the \"Browse wishlist\" button when you visit the product that has been already added to the wishlist.  IMPORTANT: It will not work if you use some full-page cache like WP Rocket or WP Total Cache."
+  },
+  {
+    "id": "wishlist_show_popup",
+    "file": "wishlist.php",
+    "section": "wishlist_section",
+    "type": "buttons",
+    "default": "enable",
+    "name": "Show wishlists popup"
+  },
+  {
+    "id": "woodmart_slider",
+    "file": "other.php",
+    "section": "other_section",
+    "type": "switcher",
+    "default": "1",
+    "name": "Enable custom slider",
+    "description": "If you enable this option, a new post type for sliders will be added to your Dashboard menu. You will be able to create sliders with page builder and place them on any page on your website."
+  },
+  {
+    "id": "yelp_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "",
+    "name": "Yelp link"
+  },
+  {
+    "id": "yoast_pages_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Yoast breadcrumbs for pages"
+  },
+  {
+    "id": "yoast_shop_breadcrumbs",
+    "file": "page-title.php",
+    "section": "page_title_section",
+    "type": "switcher",
+    "default": false,
+    "name": "Yoast breadcrumbs for shop"
+  },
+  {
+    "id": "youtube_link",
+    "file": "social.php",
+    "section": "social_links",
+    "type": "text_input",
+    "default": "#",
+    "name": "YouTube link"
+  }
+]

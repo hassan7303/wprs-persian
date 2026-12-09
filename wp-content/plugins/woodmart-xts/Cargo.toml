@@ -1,0 +1,18 @@
+[package]
+name = "wprs-plugin-woodmart-xts"
+version = "0.5.0"
+edition.workspace = true
+license.workspace = true
+description = "Admin settings bridge for the WoodMart RTL classic theme (XTS options)."
+
+[package.metadata.wprs]
+name = "WoodMart XTS"
+version = "0.5.0"
+description = "WoodMart RTL theme options panel for WPRS admin."
+author = "WPRS Contributors"
+text_domain = "woodmart-xts"
+sdk_version = "1.0.0"
+
+[dependencies]
+wprs-sdk = { path = "../../../crates/wprs-sdk" }
+wprs-theme-woodmart-rtl = { path = "../../themes/woodmart-rtl" }

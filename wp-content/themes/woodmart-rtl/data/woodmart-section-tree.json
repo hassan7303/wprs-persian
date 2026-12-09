@@ -1,0 +1,667 @@
+{
+  "tree": [
+    {
+      "id": "general_parent_section",
+      "name": "General",
+      "name_fa": "عمومی",
+      "priority": 10,
+      "icon": "xts-i-home",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "general_layout_section",
+          "name": "Layout",
+          "name_fa": "طرح‌بندی",
+          "priority": 10,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "header_banner_section",
+          "name": "Header banner",
+          "name_fa": "بنر هدر",
+          "priority": 20,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "promo_popup_section",
+          "name": "Promo popup",
+          "name_fa": "پاپ‌آپ تبلیغاتی",
+          "priority": 30,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "age_verify_section",
+          "name": "Age verify popup",
+          "name_fa": "پنجره تأیید سن",
+          "priority": 40,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "cookie_section",
+          "name": "Cookie law info",
+          "name_fa": "اطلاعات قانون کوکی",
+          "priority": 50,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "general_navbar_section",
+          "name": "Mobile bottom navbar",
+          "name_fa": "ناوبری پایین موبایل",
+          "priority": 60,
+          "icon": "xts-i-home"
+        },
+        {
+          "id": "general_search",
+          "name": "Search",
+          "name_fa": "جستجو",
+          "priority": 70,
+          "icon": "xts-i-home"
+        }
+      ]
+    },
+    {
+      "id": "page_title_section",
+      "name": "Page title",
+      "name_fa": "عنوان صفحه",
+      "priority": 30,
+      "icon": "xts-i-page-title",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "general_footer_section",
+      "name": "Footer",
+      "name_fa": "فوتر",
+      "priority": 40,
+      "icon": "xts-i-footer",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "footer_section",
+          "name": "Footer",
+          "name_fa": "فوتر",
+          "priority": 10,
+          "icon": "xts-i-footer"
+        },
+        {
+          "id": "copyrights_section",
+          "name": "Copyrights",
+          "name_fa": "کپی‌رایت",
+          "priority": 20,
+          "icon": "xts-i-footer"
+        },
+        {
+          "id": "prefooter_section",
+          "name": "Prefooter",
+          "name_fa": "پیش‌فوتر",
+          "priority": 30,
+          "icon": "xts-i-footer"
+        }
+      ]
+    },
+    {
+      "id": "general_typography_section",
+      "name": "Typography",
+      "name_fa": "تایپوگرافی",
+      "priority": 50,
+      "icon": "xts-i-typography",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "typography_section",
+          "name": "Basic",
+          "name_fa": "پایه",
+          "priority": 10,
+          "icon": "xts-i-typography"
+        },
+        {
+          "id": "advanced_typography_section",
+          "name": "Advanced",
+          "name_fa": "پیشرفته",
+          "priority": 20,
+          "icon": "xts-i-typography"
+        },
+        {
+          "id": "custom_fonts_section",
+          "name": "Custom fonts",
+          "name_fa": "فونت‌های سفارشی",
+          "priority": 30,
+          "icon": "xts-i-typography"
+        },
+        {
+          "id": "icons_fonts_section",
+          "name": "Icon fonts",
+          "name_fa": "فونت آیکون",
+          "priority": 40,
+          "icon": "xts-i-typography"
+        },
+        {
+          "id": "typekit_section",
+          "name": "Adobe fonts",
+          "name_fa": "فونت‌های Adobe",
+          "priority": 50,
+          "icon": "xts-i-typography"
+        }
+      ]
+    },
+    {
+      "id": "general_styles_section",
+      "name": "Styles and colors",
+      "name_fa": "استایل و رنگ‌ها",
+      "priority": 60,
+      "icon": "xts-i-brush",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "styles_section",
+          "name": "Styles",
+          "name_fa": "استایل‌ها",
+          "priority": 10,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "colors_section",
+          "name": "Colors",
+          "name_fa": "رنگ‌ها",
+          "priority": 20,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "pages_bg_section",
+          "name": "Pages background",
+          "name_fa": "پس‌زمینه صفحات",
+          "priority": 30,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "buttons_section",
+          "name": "Buttons",
+          "name_fa": "دکمه‌ها",
+          "priority": 40,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "forms_section",
+          "name": "Forms",
+          "name_fa": "فرم‌ها",
+          "priority": 50,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "notices_section",
+          "name": "Notices",
+          "name_fa": "اعلان‌ها",
+          "priority": 60,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "general_carousel",
+          "name": "Carousel",
+          "name_fa": "کاروسل",
+          "priority": 70,
+          "icon": "xts-i-brush"
+        },
+        {
+          "id": "general_links",
+          "name": "Links",
+          "name_fa": "لینک‌ها",
+          "priority": 70,
+          "icon": "xts-i-brush"
+        }
+      ]
+    },
+    {
+      "id": "general_blog_section",
+      "name": "Blog",
+      "name_fa": "وبلاگ",
+      "priority": 70,
+      "icon": "xts-i-book-edit",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "blog_archive_section",
+          "name": "Blog archive",
+          "name_fa": "آرشیو وبلاگ",
+          "priority": 10,
+          "icon": "xts-i-book-edit"
+        },
+        {
+          "id": "blog_singe_post_section",
+          "name": "Single post",
+          "name_fa": "نوشته تکی",
+          "priority": 20,
+          "icon": "xts-i-book-edit"
+        }
+      ]
+    },
+    {
+      "id": "general_portfolio_section",
+      "name": "Portfolio",
+      "name_fa": "پورتفولیو",
+      "priority": 80,
+      "icon": "xts-i-portfolio",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "portfolio_section",
+          "name": "Portfolio",
+          "name_fa": "پورتفولیو",
+          "priority": 10,
+          "icon": "xts-i-portfolio"
+        },
+        {
+          "id": "portfolio_archive_section",
+          "name": "Portfolio archive",
+          "name_fa": "آرشیو پورتفولیو",
+          "priority": 20,
+          "icon": "xts-i-portfolio"
+        },
+        {
+          "id": "portfolio_singe_project_section",
+          "name": "Single project",
+          "name_fa": "پروژه تکی",
+          "priority": 30,
+          "icon": "xts-i-portfolio"
+        }
+      ]
+    },
+    {
+      "id": "general_shop_section",
+      "name": "Shop",
+      "name_fa": "فروشگاه",
+      "priority": 90,
+      "icon": "xts-i-cart",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "shop_section",
+          "name": "Shop",
+          "name_fa": "فروشگاه",
+          "priority": 10,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "variable_products_section",
+          "name": "Variable products",
+          "name_fa": "محصولات متغیر",
+          "priority": 20,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "product_labels_section",
+          "name": "Product labels",
+          "name_fa": "برچسب‌های محصول",
+          "priority": 30,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "brands_section",
+          "name": "Brands",
+          "name_fa": "برندها",
+          "priority": 40,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "quick_view_section",
+          "name": "Quick view",
+          "name_fa": "مشاهده سریع",
+          "priority": 50,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "compare_section",
+          "name": "Compare",
+          "name_fa": "مقایسه",
+          "priority": 60,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "wishlist_section",
+          "name": "Wishlist",
+          "name_fa": "علاقه‌مندی",
+          "priority": 70,
+          "icon": "xts-i-cart"
+        },
+        {
+          "id": "cart_section",
+          "name": "Cart",
+          "name_fa": "سبد خرید",
+          "priority": 90,
+          "icon": ""
+        },
+        {
+          "id": "thank_you_page_section",
+          "name": "Thank you page",
+          "name_fa": "صفحه تشکر",
+          "priority": 110,
+          "icon": "xts-i-cart"
+        }
+      ]
+    },
+    {
+      "id": "general_product_archive_section",
+      "name": "Product archive",
+      "name_fa": "آرشیو محصول",
+      "priority": 100,
+      "icon": "xts-i-archive",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "product_archive_section",
+          "name": "Product archive",
+          "name_fa": "آرشیو محصول",
+          "priority": 10,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "products_grid_section",
+          "name": "Products grid",
+          "name_fa": "شبکه محصولات",
+          "priority": 20,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "products_styles_section",
+          "name": "Products loop",
+          "name_fa": "استایل حلقه محصولات",
+          "priority": 30,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "categories_styles_section",
+          "name": "Categories styles",
+          "name_fa": "استایل دسته‌ها",
+          "priority": 40,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "shop_filters_section",
+          "name": "Shop filters",
+          "name_fa": "فیلترهای فروشگاه",
+          "priority": 50,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "widgets_section",
+          "name": "Widgets",
+          "name_fa": "ویجت‌ها",
+          "priority": 60,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "shop_page_title_section",
+          "name": "Page title",
+          "name_fa": "عنوان صفحه فروشگاه",
+          "priority": 70,
+          "icon": "xts-i-archive"
+        },
+        {
+          "id": "shop_sidebar_section",
+          "name": "Sidebar",
+          "name_fa": "سایدبار",
+          "priority": 80,
+          "icon": "xts-i-archive"
+        }
+      ]
+    },
+    {
+      "id": "general_single_product_section",
+      "name": "Single product",
+      "name_fa": "محصول تکی",
+      "priority": 110,
+      "icon": "xts-i-bag",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "single_product_section",
+          "name": "Single product",
+          "name_fa": "محصول تکی",
+          "priority": 10,
+          "icon": "xts-i-bag"
+        },
+        {
+          "id": "product_images",
+          "name": "Gallery",
+          "name_fa": "گالری",
+          "priority": 20,
+          "icon": "xts-i-bag"
+        },
+        {
+          "id": "single_product_add_to_cart_section",
+          "name": "Add to cart",
+          "name_fa": "افزودن به سبد",
+          "priority": 30,
+          "icon": "xts-i-bag"
+        },
+        {
+          "id": "product_elements",
+          "name": "Elements",
+          "name_fa": "عناصر",
+          "priority": 40,
+          "icon": "xts-i-bag"
+        },
+        {
+          "id": "product_tabs",
+          "name": "Tabs",
+          "name_fa": "تب‌ها",
+          "priority": 60,
+          "icon": "xts-i-bag"
+        },
+        {
+          "id": "single_product_related_section",
+          "name": "Related & Upsells",
+          "name_fa": "مرتبط و پیشنهادی",
+          "priority": 70,
+          "icon": "xts-i-bag"
+        }
+      ]
+    },
+    {
+      "id": "my_account",
+      "name": "My account",
+      "name_fa": "حساب کاربری",
+      "priority": 115,
+      "icon": "xts-i-login",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "login_section",
+          "name": "Login / Register",
+          "name_fa": "ورود / ثبت‌نام",
+          "priority": 10,
+          "icon": "xts-i-login"
+        },
+        {
+          "id": "dashboard_section",
+          "name": "Dashboard",
+          "name_fa": "داشبورد",
+          "priority": 20,
+          "icon": "xts-i-login"
+        }
+      ]
+    },
+    {
+      "id": "general_social_profiles",
+      "name": "Social profiles",
+      "name_fa": "پروفایل‌های اجتماعی",
+      "priority": 130,
+      "icon": "xts-i-social",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "social_profiles",
+          "name": "Social profiles",
+          "name_fa": "پروفایل‌های اجتماعی",
+          "priority": 10,
+          "icon": "xts-i-social"
+        },
+        {
+          "id": "social_links",
+          "name": "Links to social profiles",
+          "name_fa": "لینک شبکه‌های اجتماعی",
+          "priority": 20,
+          "icon": "xts-i-social"
+        },
+        {
+          "id": "social_share",
+          "name": "Share buttons",
+          "name_fa": "دکمه‌های اشتراک",
+          "priority": 30,
+          "icon": "xts-i-social"
+        }
+      ]
+    },
+    {
+      "id": "api_integrations_section",
+      "name": "API integrations",
+      "name_fa": "یکپارچه‌سازی API",
+      "priority": 140,
+      "icon": "xts-i-cog",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "instagram_api_section",
+          "name": "Instagram API",
+          "name_fa": "Instagram API",
+          "priority": 10,
+          "icon": "xts-i-cog"
+        },
+        {
+          "id": "google_api_section",
+          "name": "Google map API",
+          "name_fa": "Google map API",
+          "priority": 20,
+          "icon": "xts-i-cog"
+        },
+        {
+          "id": "social_login_api_section",
+          "name": "Social authentication",
+          "name_fa": "ورود اجتماعی",
+          "priority": 30,
+          "icon": "xts-i-cog"
+        }
+      ]
+    },
+    {
+      "id": "general_performance",
+      "name": "Performance",
+      "name_fa": "عملکرد",
+      "priority": 150,
+      "icon": "xts-i-performance",
+      "has_fields": false,
+      "children": [
+        {
+          "id": "performance_css",
+          "name": "CSS",
+          "name_fa": "CSS",
+          "priority": 10,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "performance_js",
+          "name": "JS",
+          "name_fa": "JS",
+          "priority": 20,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "fonts_section",
+          "name": "Fonts & Icons",
+          "name_fa": "فونت و آیکون",
+          "priority": 30,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "performance_lazy_loading",
+          "name": "Lazy loading",
+          "name_fa": "بارگذاری تنبل",
+          "priority": 40,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "plugins_section",
+          "name": "Plugins",
+          "name_fa": "افزونه‌ها",
+          "priority": 50,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "preloader_section",
+          "name": "Preloader",
+          "name_fa": "پیش‌بارگذار",
+          "priority": 60,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "lcp_section",
+          "name": "LCP",
+          "name_fa": "LCP",
+          "priority": 70,
+          "icon": "xts-i-performance"
+        },
+        {
+          "id": "performance_other",
+          "name": "Other",
+          "name_fa": "سایر",
+          "priority": 80,
+          "icon": "xts-i-performance"
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "name": "Maintenance",
+      "name_fa": "تعمیرات",
+      "priority": 160,
+      "icon": "xts-i-tools",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "white_label_section",
+      "name": "White label",
+      "name_fa": "وایت‌لیبل",
+      "priority": 170,
+      "icon": "xts-i-tag",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "custom_css",
+      "name": "Custom CSS",
+      "name_fa": "استایل CSS سفارشی",
+      "priority": 180,
+      "icon": "xts-i-file-code-css",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "custom_js",
+      "name": "Custom JS",
+      "name_fa": "JS سفارشی",
+      "priority": 190,
+      "icon": "xts-i-file-code-js",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "other_section",
+      "name": "Other",
+      "name_fa": "سایر",
+      "priority": 200,
+      "icon": "xts-i-setting-slider-in-square",
+      "has_fields": true,
+      "children": []
+    },
+    {
+      "id": "import_export",
+      "name": "Import / Export / Reset",
+      "name_fa": "درون‌ریزی / برون‌ریزی",
+      "priority": 220,
+      "icon": "xts-i-round-right",
+      "has_fields": true,
+      "children": []
+    }
+  ],
+  "orphans": []
+}
