@@ -55,6 +55,12 @@ wprs wp --config=wprs.toml theme activate my-theme
 
 See `wp-content/themes/twentytwentyone/` for a complete production classic theme with customizer mods, nav menus, widgets, dark mode, and template parts.
 
+## PHP plugin migration
+
+Ordinary WordPress PHP plugin ZIPs can be uploaded under **Plugins → PHP Migration**
+for offline analysis and optional Rust codegen. See [PHP_MIGRATION.md](./PHP_MIGRATION.md).
+PHP is never executed.
+
 ## Plugins
 
 1. Scaffold a plugin:

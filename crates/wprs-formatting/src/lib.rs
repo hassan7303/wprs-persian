@@ -42,6 +42,8 @@ pub mod pomo;
 pub mod protocols;
 pub mod query_arg;
 pub mod rel;
+#[path = "formatting/persian.rs"]
+pub mod persian;
 #[path = "formatting/slug.rs"]
 pub mod slug;
 pub mod smilies;

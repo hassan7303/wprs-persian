@@ -22,6 +22,7 @@ wprs-query = { path = "../wprs-query" }
 wprs-rest = { path = "../wprs-rest" }
 wprs-scripts = { path = "../wprs-scripts" }
 wprs-sdk = { path = "../wprs-sdk" }
+wprs-php-migrate = { path = "../wprs-php-migrate" }
 wprs-theme = { path = "../wprs-theme" }
 chrono = { version = "0.4", default-features = false, features = ["std"] }
 chrono-tz = "0.10"

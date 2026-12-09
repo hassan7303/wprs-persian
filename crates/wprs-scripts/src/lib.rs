@@ -93,6 +93,8 @@ pub struct Dependency {
     pub media: Option<String>,
     /// `extra['module_dependencies']`: the script module IDs it imports.
     pub module_dependencies: Vec<String>,
+    /// `extra['rtl'] === 'replace'` — swap `.css` for `-rtl.css` when `text_direction` is rtl.
+    pub rtl_replace: bool,
 }
 impl Dependency {
     pub fn new(handle: &str, src: Option<&str>, deps: &[&str], ver: Ver, footer: bool) -> Self {
@@ -109,6 +111,7 @@ impl Dependency {
             bool_src: None,
             media: None,
             module_dependencies: Vec::new(),
+            rtl_replace: false,
         }
     }
 }
@@ -1040,13 +1043,14 @@ impl Dependencies {
         handle: &str,
         out: &mut Vec<u8>,
     ) -> Result<bool, ScriptError> {
-        let (obj_bool_src, obj_src, obj_ver, obj_media) = {
+        let (obj_bool_src, obj_src, obj_ver, obj_media, obj_rtl_replace) = {
             let obj = self.get(handle).expect("registered handle");
             (
                 obj.bool_src.clone(),
                 obj.src.clone(),
                 obj.ver.clone(),
                 obj.media.clone(),
+                obj.rtl_replace,
             )
         };
         let inline_style = self.inline_style(handle);
@@ -1113,12 +1117,9 @@ impl Dependencies {
         };
         let href = wprs_formatting::url::esc_url(ctx, text(&href), Value::Null, text("display"))
             .map_err(|e| ScriptError(e.to_string()))?;
-        let href = string(href, "esc_url")?;
+        let mut href = string(href, "esc_url")?;
         if href.is_empty() {
             return Ok(true);
-        }
-        if self.text_direction == "rtl" {
-            return unsupported("right-to-left style link tags");
         }
         let media = obj_media.unwrap_or_else(|| "all".into());
         let attr = |ctx: &mut C, value: &str| -> Result<String, ScriptError> {
@@ -1134,8 +1135,23 @@ impl Dependencies {
             )?;
             string(escaped, "esc_attr")
         };
+        let mut id_suffix = "-css";
+        if self.text_direction == "rtl" && obj_rtl_replace {
+            // WP `rtl=replace`: `.min.css` / `.css` → `-rtl.min.css` / `-rtl.css`.
+            if let Some(stem) = href.strip_suffix(".min.css") {
+                if !stem.ends_with("-rtl") {
+                    href = format!("{stem}-rtl.min.css");
+                    id_suffix = "-rtl-css";
+                }
+            } else if let Some(stem) = href.strip_suffix(".css")
+                && !stem.ends_with("-rtl")
+            {
+                href = format!("{stem}-rtl.css");
+                id_suffix = "-rtl-css";
+            }
+        }
         let tag = format!(
-            "<link rel='stylesheet' id='{}-css' href='{href}' media='{}' />\n",
+            "<link rel='stylesheet' id='{}{id_suffix}' href='{href}' media='{}' />\n",
             attr(ctx, handle)?,
             attr(ctx, &media)?
         );

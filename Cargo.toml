@@ -26,6 +26,7 @@ members = [
     "crates/wprs-rest",
     "crates/wprs-scripts",
     "crates/wprs-sdk",
+    "crates/wprs-php-migrate",
     "crates/wprs-theme",
     "crates/wprs-theme-macros",
     "wp-content/plugins/wprs-cf",

@@ -187,8 +187,10 @@ pub(crate) fn serve(ctx: &mut Ctx, query: &str) -> Result<Response> {
     let action = esc_url(ctx, &action)?;
     let upload_nonce = nonce(ctx, "plugin-upload")?;
     let referer = referer_field(ctx)?;
+    // Keep the WordPress-shaped upload UI, but warn that WPRS only runs native
+    // Rust plugins (zip/PHP installs are rejected with an admin error page).
     let upload = format!(
-        "<div class=\"upload-plugin\">\n\t<p class=\"install-help\">If you have a plugin in a .zip format, you may install or update it by uploading it here.</p>\n\t<form method=\"post\" enctype=\"multipart/form-data\" class=\"wp-upload-form\" action=\"{action}\">\n\t\t<input type=\"hidden\" id=\"_wpnonce\" name=\"_wpnonce\" value=\"{upload_nonce}\" />{referer}\t\t<label class=\"screen-reader-text\" for=\"pluginzip\">\n\t\t\tPlugin zip file\t\t</label>\n\t\t<input type=\"file\" id=\"pluginzip\" name=\"pluginzip\" accept=\".zip\" />\n\t\t<input type=\"submit\" name=\"install-plugin-submit\" id=\"install-plugin-submit\" class=\"button\" value=\"Install Now\"  />\t</form>\n</div>\n"
+        "<div class=\"upload-plugin\">\n\t<div class=\"notice notice-warning inline\"><p><strong>WPRS note:</strong> Uploaded <code>.zip</code> PHP plugins cannot run here. Plugins must be compiled native Rust crates wired into the <code>wprs</code> binary.</p></div>\n\t<p class=\"install-help\">If you have a plugin in a .zip format, you may attempt to upload it here. WPRS will reject PHP plugin packages.</p>\n\t<form method=\"post\" enctype=\"multipart/form-data\" class=\"wp-upload-form\" action=\"{action}\">\n\t\t<input type=\"hidden\" id=\"_wpnonce\" name=\"_wpnonce\" value=\"{upload_nonce}\" />{referer}\t\t<label class=\"screen-reader-text\" for=\"pluginzip\">\n\t\t\tPlugin zip file\t\t</label>\n\t\t<input type=\"file\" id=\"pluginzip\" name=\"pluginzip\" accept=\".zip\" />\n\t\t<input type=\"submit\" name=\"install-plugin-submit\" id=\"install-plugin-submit\" class=\"button\" value=\"Install Now\"  />\t</form>\n</div>\n"
     );
     if tab == "upload" {
         out.push_str(&upload);

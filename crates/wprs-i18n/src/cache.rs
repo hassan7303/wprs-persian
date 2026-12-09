@@ -167,3 +167,68 @@ fn fallback_locale(locale: &str) -> Arc<LoadedLocale> {
         wp_locale,
     })
 }
+
+/// Load a plugin/theme textdomain catalog: `{lang_dir}/plugins|{themes}/{domain}-{locale}.mo`,
+/// then `{lang_dir}/{domain}-{locale}.mo`. Returns an empty catalog on miss (never panics).
+pub fn load_textdomain(
+    lang_dir: Option<&Path>,
+    domain: &str,
+    locale: &str,
+    kind: TextdomainKind,
+) -> Arc<MoCatalog> {
+    let locale = locale.trim();
+    let domain = domain.trim();
+    if locale.is_empty() || locale == "en_US" || domain.is_empty() {
+        return Arc::new(MoCatalog::default());
+    }
+    let Some(dir) = lang_dir else {
+        return Arc::new(MoCatalog::default());
+    };
+    let file = format!("{domain}-{locale}.mo");
+    let candidates = match kind {
+        TextdomainKind::Plugin => vec![dir.join("plugins").join(&file), dir.join(&file)],
+        TextdomainKind::Theme => vec![dir.join("themes").join(&file), dir.join(&file)],
+        TextdomainKind::Any => vec![
+            dir.join("plugins").join(&file),
+            dir.join("themes").join(&file),
+            dir.join(&file),
+        ],
+    };
+    for path in candidates {
+        let mtime = std::fs::metadata(&path).and_then(|m| m.modified()).ok();
+        if let Ok(guard) = cache().read()
+            && let Some(entry) = guard.get(&path)
+            && entry.mtime == mtime
+        {
+            return Arc::clone(&entry.loaded.catalog);
+        }
+        if let Ok(catalog) = MoCatalog::from_file(&path) {
+            let catalog = Arc::new(catalog);
+            let wp_locale = Arc::new(WpLocale::from_catalog(&catalog));
+            let loaded = Arc::new(LoadedLocale {
+                locale: locale.to_owned(),
+                catalog: Arc::clone(&catalog),
+                wp_locale,
+            });
+            if let Ok(mut guard) = cache().write() {
+                guard.insert(
+                    path,
+                    CachedEntry {
+                        mtime,
+                        loaded,
+                    },
+                );
+            }
+            return catalog;
+        }
+    }
+    Arc::new(MoCatalog::default())
+}
+
+/// Where to look for `{domain}-{locale}.mo` files.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum TextdomainKind {
+    Plugin,
+    Theme,
+    Any,
+}

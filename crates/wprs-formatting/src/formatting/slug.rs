@@ -226,21 +226,104 @@ const SAVE_SPACES: &[&str] = &[
     "%e2%80%af",
 ];
 
-/// formatting.php::sanitize_title_with_dashes.
+/// Arabic-script letter / mark ranges kept readable in slugs (not percent-encoded).
+fn is_arabic_script_letter(c: char) -> bool {
+    matches!(
+        c,
+        '\u{0600}'..='\u{06FF}' // Arabic
+            | '\u{0750}'..='\u{077F}' // Arabic Supplement
+            | '\u{08A0}'..='\u{08FF}' // Arabic Extended-A
+            | '\u{FB50}'..='\u{FDFF}' // Arabic Presentation Forms-A
+            | '\u{FE70}'..='\u{FEFF}' // Arabic Presentation Forms-B
+    ) && !matches!(
+        c,
+        '\u{200C}' | '\u{200D}' | '\u{200E}' | '\u{200F}' // ZWNJ/ZWJ/LRM/RLM
+            | '\u{061C}' // ALM
+    )
+}
+
+/// formatting.php::sanitize_title_with_dashes, extended to preserve Arabic/Persian
+/// letters as UTF-8 (no forced transliteration). Latin non-ASCII still follows
+/// WordPress percent-encoding via `utf8_uri_encode`.
 pub fn sanitize_title_with_dashes<E>(title: &[u8], save: bool) -> Result<Vec<u8>, EscapeError<E>> {
     let title = strip_tags(title);
     let title = preserve_octets(&title);
-    let title = if crate::utf8::wp_is_valid_utf8(&title) {
+    if crate::utf8::wp_is_valid_utf8(&title) {
         let lower = std::str::from_utf8(&title)
             .expect("validated UTF-8")
             .to_lowercase();
-        crate::accents::utf8_uri_encode(lower.as_bytes(), 200, false)
-    } else {
-        title
-    };
+        let mut encoded = Vec::with_capacity(lower.len() * 2);
+        let mut latin_buf = String::new();
+        let flush_latin = |buf: &mut String, out: &mut Vec<u8>| {
+            if buf.is_empty() {
+                return;
+            }
+            out.extend_from_slice(&crate::accents::utf8_uri_encode(
+                buf.as_bytes(),
+                200,
+                false,
+            ));
+            buf.clear();
+        };
+        for c in lower.chars() {
+            if is_arabic_script_letter(c) {
+                flush_latin(&mut latin_buf, &mut encoded);
+                // Keep Persian/Arabic letters readable in the slug.
+                let mut b = [0u8; 4];
+                encoded.extend_from_slice(c.encode_utf8(&mut b).as_bytes());
+            } else if matches!(c, '\u{200C}' | '\u{200D}') {
+                // ZWNJ/ZWJ: drop for URL safety (do not leave empty gaps).
+                flush_latin(&mut latin_buf, &mut encoded);
+            } else {
+                latin_buf.push(c);
+            }
+        }
+        flush_latin(&mut latin_buf, &mut encoded);
+        let mut title = encoded;
+        // Percent-encoded Latin is ASCII; Arabic letters remain as UTF-8 bytes.
+        // Lowercase only the ASCII portion.
+        for b in &mut title {
+            if b.is_ascii_uppercase() {
+                *b = b.to_ascii_lowercase();
+            }
+        }
+        if save {
+            for from in SAVE_DASH.iter().chain(SAVE_DASH_ENTITIES) {
+                title = replace_all(title, from.as_bytes(), b"-");
+            }
+            title = replace_all(title, b"/", b"-");
+            for from in SAVE_STRIP {
+                title = replace_all(title, from.as_bytes(), b"");
+            }
+            for from in SAVE_SPACES {
+                title = replace_all(title, from.as_bytes(), b"-");
+            }
+            title = replace_all(title, b"%c3%97", b"x");
+        }
+        let mut title = replace_all(entities(&title), b".", b"-");
+        // Retain ASCII slug charset plus UTF-8 continuation / leading bytes for
+        // preserved Arabic letters (bytes >= 0x80).
+        title.retain(|c| {
+            matches!(c, b'%' | b'a'..=b'z' | b'0'..=b'9' | b' ' | b'_' | b'-') || *c >= 0x80
+        });
+        let mut out: Vec<u8> = Vec::with_capacity(title.len());
+        for c in title {
+            let c = if pcre_space(c) { b'-' } else { c };
+            if c == b'-' && out.last() == Some(&b'-') {
+                continue;
+            }
+            out.push(c);
+        }
+        let start = out.iter().position(|c| *c != b'-').unwrap_or(out.len());
+        let end = out
+            .iter()
+            .rposition(|c| *c != b'-')
+            .map_or(start, |i| i + 1);
+        return Ok(out[start..end].to_vec());
+    }
+    // Invalid UTF-8: legacy ASCII-only path.
     let mut title = title.to_ascii_lowercase();
     if save {
-        // str_replace with an array applies each search in order.
         for from in SAVE_DASH.iter().chain(SAVE_DASH_ENTITIES) {
             title = replace_all(title, from.as_bytes(), b"-");
         }
@@ -385,6 +468,33 @@ mod tests {
         assert_eq!(
             sanitize_title_with_dashes::<E>("café".as_bytes(), true).unwrap(),
             b"caf%c3%a9"
+        );
+    }
+
+    #[test]
+    fn persian_unicode_slugs() {
+        let slug = sanitize_title_with_dashes::<E>(
+            "آموزش برنامه‌نویسی با Rust".as_bytes(),
+            true,
+        )
+        .unwrap();
+        let s = String::from_utf8(slug).unwrap();
+        assert!(s.contains("آموزش"), "{s}");
+        assert!(s.contains("برنامهنویسی") || s.contains("برنامه-نویسی") || s.contains("برنامه‌نویسی"), "{s}");
+        assert!(s.contains("rust"), "{s}");
+        assert!(!s.contains('\u{200c}'), "ZWNJ must be stripped: {s}");
+        // Mixed / punctuation-only must not panic or return empty without fallback path.
+        assert!(!sanitize_title_with_dashes::<E>("سلام!!!".as_bytes(), true)
+            .unwrap()
+            .is_empty());
+        assert!(
+            sanitize_title_with_dashes::<E>("!!!".as_bytes(), true)
+                .unwrap()
+                .is_empty()
+        );
+        assert_eq!(
+            sanitize_title_with_dashes::<E>("Hello World".as_bytes(), true).unwrap(),
+            b"hello-world"
         );
     }
 

@@ -1,0 +1,29 @@
+# Isolated workspace for offline testing when the full WPRS tree cannot resolve
+# crates.io deps. Usage:
+#   cp standalone-Cargo.toml /tmp/wprs-php-migrate-test/Cargo.toml
+# Prefer: cargo test --manifest-path crates/wprs-php-migrate/standalone-workspace/Cargo.toml
+
+[workspace]
+members = ["."]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "GPL-2.0-or-later"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1" }
+
+[package]
+name = "wprs-php-migrate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+miniz_oxide = { path = "../../third-party/miniz_oxide/miniz_oxide", default-features = false, features = ["with-alloc"] }
+adler2 = { path = "../../third-party/adler2", default-features = false }

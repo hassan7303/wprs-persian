@@ -21,6 +21,10 @@ pub use crate::options::{
     add_option, delete_option, delete_transient, get_option, get_option_as, get_transient,
     set_transient, update_option,
 };
+pub use crate::i18n::{
+    is_rtl, load_plugin_textdomain, load_site_locale, site_locale, translate, translate_default,
+    translate_plural, translate_with_context,
+};
 pub use crate::plugin::{Plugin, PluginError, PluginMeta, PluginRegistry, SDK_VERSION};
 pub use crate::{define_action_hook, define_filter_hook};
 pub use wprs_php::{Key, PhpArray, Value};

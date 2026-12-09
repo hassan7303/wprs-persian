@@ -158,23 +158,41 @@ fn default_settings(ctx: &mut Ctx, admin: &mut Admin) -> Result<Settings> {
     settings.set("alignWide", Value::Bool(false));
     settings.set("allowedBlockTypes", Value::Bool(true));
     settings.set("allowedMimeTypes", allowed_mime_types(ctx, admin)?);
-    static DEFAULT_EDITOR_STYLES: OnceLock<Value> = OnceLock::new();
-    let default_styles = DEFAULT_EDITOR_STYLES
-        .get_or_init(|| {
-            list(vec![assoc(vec![(
-                "css",
-                text(
-                    include_str!(
-                        "../../../../assets/wp-includes/css/dist/block-editor/default-editor-styles.css"
-                    )
-                    .as_bytes(),
-                ),
-            )])])
-        })
-        .clone();
+    let is_rtl = admin.locale(ctx)?.wp_locale.is_rtl();
+    static DEFAULT_EDITOR_STYLES_LTR: OnceLock<Value> = OnceLock::new();
+    static DEFAULT_EDITOR_STYLES_RTL: OnceLock<Value> = OnceLock::new();
+    let default_styles = if is_rtl {
+        DEFAULT_EDITOR_STYLES_RTL
+            .get_or_init(|| {
+                list(vec![assoc(vec![(
+                    "css",
+                    text(
+                        include_str!(
+                            "../../../../assets/wp-includes/css/dist/block-editor/default-editor-styles-rtl.css"
+                        )
+                        .as_bytes(),
+                    ),
+                )])])
+            })
+            .clone()
+    } else {
+        DEFAULT_EDITOR_STYLES_LTR
+            .get_or_init(|| {
+                list(vec![assoc(vec![(
+                    "css",
+                    text(
+                        include_str!(
+                            "../../../../assets/wp-includes/css/dist/block-editor/default-editor-styles.css"
+                        )
+                        .as_bytes(),
+                    ),
+                )])])
+            })
+            .clone()
+    };
     settings.set("defaultEditorStyles", default_styles);
     settings.set("blockCategories", Value::Null);
-    settings.set("isRTL", Value::Bool(false));
+    settings.set("isRTL", Value::Bool(is_rtl));
     settings.set("imageDefaultSize", text(default_size.as_bytes()));
     settings.set("imageDimensions", Value::Array(dimensions));
     settings.set("imageEditing", Value::Bool(true));

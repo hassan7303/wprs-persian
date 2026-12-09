@@ -398,6 +398,9 @@ fn base_registries() -> &'static BaseRegistries {
                 {
                     dependency.media = Some(media.into());
                 }
+                if kind == "styles" && item["extra"]["rtl"] == serde_json::json!("replace") {
+                    dependency.rtl_replace = true;
+                }
                 registry.add(dependency);
             }
         }

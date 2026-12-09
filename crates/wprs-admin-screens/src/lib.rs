@@ -17,6 +17,7 @@ pub const SCREENS: &[&[wprs_runtime::admin::routes::Screen]] = &[
     screens::importers::SCREENS,
     screens::media_upload::SCREENS,
     screens::multisite_entries::SCREENS,
+    screens::php_migrate::SCREENS,
     screens::plugin_install::SCREENS,
     screens::plugins::SCREENS,
     screens::privacy::SCREENS,

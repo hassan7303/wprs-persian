@@ -33,6 +33,8 @@ pub(crate) struct Style {
     pub(crate) inlined_src: Option<Vec<u8>>,
     /// The `$media` argument; None is 'all'.
     pub(crate) media: Option<String>,
+    /// When true, RTL locales replace `.css` with `-rtl.css` (WP `rtl=replace`).
+    pub(crate) rtl_replace: bool,
 }
 
 #[derive(Debug, Default)]
@@ -66,6 +68,7 @@ impl Styles {
             after: Vec::new(),
             inlined_src: None,
             media: None,
+            rtl_replace: false,
         }
     }
     /// wp_maybe_inline_styles.
@@ -128,6 +131,7 @@ pub(crate) fn block_style_for(handle: &str, site: &[u8], rtl: bool) -> Option<St
             after: Vec::new(),
             inlined_src: None,
             media: None,
+            rtl_replace: false,
         });
     }
     let Some((_, css)) = crate::assets::BLOCK_STYLES.iter().find(|(n, _)| *n == name) else {
@@ -151,7 +155,24 @@ pub(crate) fn block_style_for(handle: &str, site: &[u8], rtl: bool) -> Option<St
         after: Vec::new(),
         inlined_src: None,
         media: None,
+        rtl_replace: false,
     })
+}
+
+/// Rewrite a stylesheet `src` for RTL when `rtl_replace` is set (`.css` → `-rtl.css`).
+fn rtl_replace_src(src: &[u8]) -> Vec<u8> {
+    const CANDIDATES: &[(&[u8], &[u8])] = &[
+        (b".min.css", b"-rtl.min.css"),
+        (b".css", b"-rtl.css"),
+    ];
+    for (from, to) in CANDIDATES {
+        if let Some(stem) = src.strip_suffix(*from)
+            && !stem.ends_with(b"-rtl")
+        {
+            return [stem, *to].concat();
+        }
+    }
+    src.to_vec()
 }
 
 /// WP_Styles::do_item output for one handle (no concatenation).
@@ -163,6 +184,12 @@ pub(crate) fn style_tag<C: ThemeContext>(
     if let Some(src) = &style.src {
         require_unhooked(ctx, "style_loader_src")?;
         require_unhooked(ctx, "style_loader_tag")?;
+        let use_rtl = style.rtl_replace && wprs_feeds::i18n::is_rtl(ctx)?;
+        let src = if use_rtl {
+            rtl_replace_src(src)
+        } else {
+            src.clone()
+        };
         // WP_Styles::_css_href: a relative src gets the base URL (site_url()).
         let absolute =
             src.starts_with(b"http://") || src.starts_with(b"https://") || src.starts_with(b"//");

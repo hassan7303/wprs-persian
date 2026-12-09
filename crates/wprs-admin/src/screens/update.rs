@@ -332,7 +332,8 @@ pub(crate) fn serve(ctx: &mut Ctx, query: &str) -> Result<Response> {
                 return Ok(page);
             }
             // File_Upload_Upgrader: a zip would install code wprs cannot run
-            // (PHP plugins) or load (themes are compiled in).
+            // (PHP plugins) or load (themes are compiled in). Return a normal
+            // admin error page instead of the generic not-implemented JSON.
             let multipart = ctx
                 .rest_body
                 .1
@@ -344,7 +345,15 @@ pub(crate) fn serve(ctx: &mut Ctx, query: &str) -> Result<Response> {
                     .get(&Key::from_bytes(b"package".to_vec()))
                     .is_some()
             {
-                return unsupported("installing uploaded plugins and themes");
+                let kind = if plugin { "plugin" } else { "theme" };
+                let message = format!(
+                    "WPRS cannot install uploaded {kind} packages from a .zip file. \
+                     PHP plugins and classic themes are not executed at runtime. \
+                     Add a native Rust {kind} under <code>wp-content/{kind}s/</code>, \
+                     wire it into the workspace, rebuild the <code>wprs</code> binary, \
+                     then activate it from the admin."
+                );
+                return super::screens::die(ctx, &admin, &message, None, 500);
             }
             super::screens::die(ctx, &admin, "Please select a file", None, 500)
         }

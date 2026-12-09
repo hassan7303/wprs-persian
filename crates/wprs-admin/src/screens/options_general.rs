@@ -358,10 +358,20 @@ pub(crate) fn render(ctx: &mut Ctx, admin: &mut Admin) -> Result<String> {
     out.push_str(" />\n\tAnyone can register</label>\n</fieldset></td>\n</tr>\n\n<tr>\n<th scope=\"row\"><label for=\"default_role\">New User Default Role</label></th>\n<td>\n\t");
     out.push_str(&default_role_select(ctx)?);
     out.push_str("</td>\n</tr>\n\n\t");
-    // The Site Language row appears when a language is installed or
-    // downloadable; neither is the case here.
-    super::profile::available_languages(ctx)?;
+    // Site Language: installed packs under wp-content/languages/ (no wordpress.org download).
+    let installed = super::profile::available_languages(ctx)?;
     super::profile::available_translations(ctx)?;
+    if !installed.is_empty() {
+        let current = match option(ctx, "WPLANG")? {
+            Value::String(s) => lossy(&s),
+            _ => String::new(),
+        };
+        let dropdown =
+            super::profile::dropdown_languages(ctx, "WPLANG", "WPLANG", &current, false)?;
+        out.push_str("<tr>\n<th scope=\"row\"><label for=\"WPLANG\">Site Language</label></th>\n<td>\n\t");
+        out.push_str(&dropdown);
+        out.push_str("\n</td>\n</tr>\n\n\t");
+    }
     out.push_str(&timezone_row(ctx)?);
     out.push_str(&date_time_rows(ctx)?);
     out.push_str("<tr>\n<th scope=\"row\"><label for=\"start_of_week\">Week Starts On</label></th>\n<td><select name=\"start_of_week\" id=\"start_of_week\">\n");

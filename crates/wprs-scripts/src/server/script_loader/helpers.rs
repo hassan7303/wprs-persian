@@ -105,7 +105,7 @@ pub(crate) fn wp_localize_jquery_ui_datepicker(ctx: &mut Ctx, scripts: &mut WpDe
         ("dayNamesMin", list(&WEEKDAYS_INITIAL)),
         ("dateFormat", Value::String(format)),
         ("firstDay", first_day),
-        ("isRTL", Value::Bool(false)),
+        ("isRTL", Value::Bool(scripts.text_direction == "rtl")),
     ]);
     // JSON_HEX_TAG | JSON_UNESCAPED_SLASHES
     let encoded =

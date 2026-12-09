@@ -31,6 +31,8 @@ pub(crate) mod multisite_entries;
 pub(crate) mod nav_menus;
 #[path = "../../wprs-admin/src/screens/network_admin.rs"]
 pub(crate) mod network_admin;
+#[path = "../../wprs-admin/src/screens/php_migrate.rs"]
+pub(crate) mod php_migrate;
 #[path = "../../wprs-admin/src/screens/plugin_install.rs"]
 pub(crate) mod plugin_install;
 #[path = "../../wprs-admin/src/screens/plugins.rs"]

@@ -466,6 +466,11 @@ pub fn build(ctx: &mut Ctx, admin: &mut Admin) -> Result<bool> {
         10,
         item(&["Add Plugin", "install_plugins", "plugin-install.php"]),
     );
+    m.set_sub(
+        "plugins.php",
+        12,
+        item(&["PHP Migration", "activate_plugins", "php-migrate.php"]),
+    );
     if classic {
         m.set_sub(
             "plugins.php",

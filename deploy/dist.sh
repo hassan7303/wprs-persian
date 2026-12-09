@@ -311,9 +311,9 @@ if [[ -d "${REPO_ROOT}/wp-content" ]]; then
     find "${STAGE_DIR}/assets/wp-content" -type d \( -name 'src' -o -name 'target' -o -name 'tests' \) -prune -exec rm -rf {} +
 fi
 # Never ship local uploads or cache inside a release bundle.
+# Language packs under wp-content/languages/ are intentionally shipped (e.g. fa_IR).
 rm -rf "${STAGE_DIR}/assets/wp-content/uploads" \
-       "${STAGE_DIR}/assets/wp-content/cache" \
-       "${STAGE_DIR}/assets/wp-content/languages"
+       "${STAGE_DIR}/assets/wp-content/cache"
 
 if [[ "${SLIM}" -eq 1 ]]; then
     slim_assets "${STAGE_DIR}/assets"

@@ -6,7 +6,9 @@ pub mod cache;
 pub mod locale;
 pub mod mo;
 
-pub use cache::{LoadedLocale, load_admin_locale, load_default_locale};
+pub use cache::{
+    LoadedLocale, TextdomainKind, load_admin_locale, load_default_locale, load_textdomain,
+};
 pub use locale::{WpLocale, locale_to_bcp47};
 pub use mo::{MoCatalog, eval_plural_expr};
 

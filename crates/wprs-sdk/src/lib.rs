@@ -7,6 +7,7 @@
 pub mod extensions;
 pub mod formatting;
 pub mod hooks;
+pub mod i18n;
 pub mod options;
 pub mod plugin;
 pub mod prelude;

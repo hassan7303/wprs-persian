@@ -1741,6 +1741,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
                     after: Vec::new(),
                     inlined_src: None,
                     media: None,
+                    rtl_replace: false,
                 });
             }
             styles.enqueue(&handle);
@@ -1779,6 +1780,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
                     after: Vec::new(),
                     inlined_src: None,
                     media: None,
+                    rtl_replace: false,
                 });
                 styles.enqueue(sheet.handle);
             }
@@ -1812,6 +1814,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
                 after,
                 inlined_src: None,
                 media: None,
+            rtl_replace: false,
             });
         }
         styles.queue.insert(0, "admin-bar".into());
@@ -1866,6 +1869,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
         after: Vec::new(),
         inlined_src: None,
         media: None,
+        rtl_replace: false,
     });
     styles.enqueue("wp-block-library");
     // wp_enqueue_global_styles and wp_add_global_styles_for_blocks.
@@ -1915,6 +1919,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
         after: Vec::new(),
         inlined_src: None,
         media: None,
+        rtl_replace: false,
     });
     styles.enqueue("wp-block-template-skip-link");
     // The theme's own stylesheet (twentytwentyfive_enqueue_styles).
@@ -1929,6 +1934,7 @@ pub fn render<C: ThemeContext>(ctx: &mut C, main: &WpQuery) -> Result<Vec<u8>, T
             after: Vec::new(),
             inlined_src: None,
             media: None,
+            rtl_replace: false,
         });
         styles.enqueue(style.handle);
     }
@@ -3133,6 +3139,7 @@ pub fn rest_legacy_widget_preview<C: ThemeContext>(
         after: Vec::new(),
         inlined_src: None,
         media: None,
+        rtl_replace: false,
     };
     for (_, css) in theme.block_styles {
         library.after.push((*css).into());
@@ -3178,6 +3185,7 @@ pub fn rest_legacy_widget_preview<C: ThemeContext>(
             after: Vec::new(),
             inlined_src: None,
             media: None,
+            rtl_replace: false,
         });
         styles.enqueue(style.handle);
     }

@@ -592,6 +592,7 @@ pub fn wp_register_style<C: ThemeContext>(
         after: Vec::new(),
         inlined_src: None,
         media: Some(media.to_owned()),
+        rtl_replace: false,
     });
     true
 }
@@ -634,12 +635,15 @@ pub fn wp_add_inline_style<C: ThemeContext>(ctx: &mut C, handle: &str, data: &st
     }
 }
 
-/// wp_style_add_data( $handle, $key, $value ) for the `rtl` key, which only
-/// changes output for right-to-left locales.
-pub fn wp_style_add_rtl<C: ThemeContext>(ctx: &mut C, _handle: &str) -> Result<(), ThemeError> {
-    if is_rtl(ctx)? {
-        return unsupported("RTL stylesheet replacement");
+/// wp_style_add_data( $handle, $key, $value ) for the `rtl` key (`replace`).
+/// Marks the handle so RTL locales print `-rtl.css` instead of `.css`.
+pub fn wp_style_add_rtl<C: ThemeContext>(ctx: &mut C, handle: &str) -> Result<(), ThemeError> {
+    if let Some(style) = assets(ctx).styles.get(handle) {
+        style.rtl_replace = true;
+        return Ok(());
     }
+    // Missing handle is a no-op (WordPress returns false); do not break render.
+    let _ = handle;
     Ok(())
 }
 
@@ -858,10 +862,10 @@ fn rsd_link<C: ThemeContext>(ctx: &mut C) -> Result<(), ThemeError> {
 }
 
 fn locale_stylesheet<C: ThemeContext>(ctx: &mut C) -> Result<(), ThemeError> {
-    if is_rtl(ctx)? {
-        return unsupported("locale stylesheets");
-    }
-    crate::comments::require_unhooked(ctx, &["locale_stylesheet_uri"])
+    // Locale/RTL alternate stylesheets are optional; missing files must not fail.
+    crate::comments::require_unhooked(ctx, &["locale_stylesheet_uri"])?;
+    let _ = is_rtl(ctx)?;
+    Ok(())
 }
 
 fn robots<C: ThemeContext>(ctx: &mut C) -> Result<(), ThemeError> {
@@ -982,6 +986,7 @@ fn register_default_styles<C: ThemeContext>(ctx: &mut C) {
             after: Vec::new(),
             inlined_src: None,
             media: None,
+            rtl_replace: false,
         });
     }
     register_default_style(
@@ -1376,6 +1381,7 @@ fn register_default_style<C: ThemeContext>(
         after: Vec::new(),
         inlined_src: None,
         media: None,
+        rtl_replace: false,
     });
 }
 

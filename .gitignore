@@ -1,6 +1,8 @@
 # Build artifacts and release bundles.
 /target/
 /dist/
+/crates/wprs-php-migrate/standalone-workspace/target/
+/crates/wprs-php-migrate/standalone-workspace/Cargo.lock
 
 # Runtime configuration contains database passwords and authentication salts.
 /wprs.toml
@@ -8,4 +10,16 @@
 # Runtime mutable site content inside wp-content/.
 /wp-content/uploads/
 /wp-content/cache/
-/wp-content/languages/
+# Track shipped language packs; ignore any local-only runtime extras.
+/wp-content/languages/*
+!/wp-content/languages/README.md
+!/wp-content/languages/fa_IR.mo
+!/wp-content/languages/fa_IR.po
+!/wp-content/languages/admin-fa_IR.mo
+!/wp-content/languages/admin-fa_IR.po
+!/wp-content/languages/admin-network-fa_IR.mo
+!/wp-content/languages/admin-network-fa_IR.po
+!/wp-content/languages/continents-cities-fa_IR.mo
+!/wp-content/languages/continents-cities-fa_IR.po
+!/wp-content/languages/fa_IR-*.json
+!/wp-content/languages/admin-fa_IR-*.json
