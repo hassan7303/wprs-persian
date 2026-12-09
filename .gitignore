@@ -23,3 +23,6 @@
 !/wp-content/languages/continents-cities-fa_IR.po
 !/wp-content/languages/fa_IR-*.json
 !/wp-content/languages/admin-fa_IR-*.json
+
+# local vendored clones (nested git repos)
+/third-party/*/
